@@ -16,7 +16,7 @@
 ({"source": "smm", "title", "yt_title", "yt_description", "tiktok_caption", "yt_tags"}) και
 `python3 make_queue.py <out_dir> <repo_root> auto` → αντικαθιστά το post <BRAND>-<ημ/νία>-post.
 """
-import argparse, json, os, re, subprocess, sys
+import argparse, hashlib, json, os, re, subprocess, sys
 from datetime import date, timedelta
 
 ANCHOR = date(2026, 12, 18)          # Παρασκευή NDT· μετά εναλλάξ ανά εβδομάδα
@@ -57,6 +57,14 @@ def probe(path):
             'dur': float(j['format']['duration']), 'mb': os.path.getsize(path) / 1e6}
 
 
+def md5_of(path):
+    h = hashlib.md5()
+    with open(path, 'rb') as f:
+        for chunk in iter(lambda: f.read(1 << 20), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+
 def lufs(path):
     r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', path, '-af', 'ebur128', '-f', 'null', '-'],
                        capture_output=True, text=True)
@@ -69,7 +77,17 @@ def main():
     ap.add_argument('video'); ap.add_argument('brand', choices=['NDT', 'AMAZE'])
     ap.add_argument('repo'); ap.add_argument('out')
     ap.add_argument('--from', dest='start'); ap.add_argument('--date')
+    ap.add_argument('--force', action='store_true', help='και αν η πηγή έχει ήδη μπει στην ουρά')
     a = ap.parse_args()
+    # Η πηγή μπορεί να μείνει στο «ΝΕΑ REELS SMM» αν ο connector δεν μπορεί να τη μετακινήσει (αρχείο του SMM):
+    # used_assets.txt «smm <id ουράς> md5=<md5 της πηγής>» → δεν ξαναμπαίνει στην ουρά.
+    used = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'used_assets.txt')
+    src_md5 = md5_of(a.video)
+    if not a.force and os.path.exists(used):
+        for line in open(used, encoding='utf-8'):
+            if f'md5={src_md5}' in line:
+                sys.exit(f'ΗΔΗ ΣΤΗΝ ΟΥΡΑ: η πηγή είναι το {line.split()[1]} (used_assets.txt). '
+                         'Μην το ξαναβάλεις· μετακίνησε την πηγή στο ΧΡΗΣΙΜΟΠΟΙΗΜΕΝΑ ή --force.')
     taken = smm_fridays(a.repo)
     if a.date:
         d = date.fromisoformat(a.date)
@@ -105,7 +123,8 @@ def main():
                     '-i', dst, '-frames:v', '1', '-q:v', '3', dst.replace('_reel.mp4', '_reel_cover.jpg')], check=True)
     out = probe(dst)
     res = {'date': d.isoformat(), 'brand': a.brand, 'file': dst, 'duration_s': round(out['dur'], 1),
-           'mb': round(out['mb'], 1), 'source_lufs': loud, 'notes': notes}
+           'mb': round(out['mb'], 1), 'source_lufs': loud, 'source_md5': src_md5, 'notes': notes,
+           'used_assets_line': f'smm {a.brand}-{d.isoformat()}-post md5={src_md5}'}
     if out['dur'] > STORY_MAX_S:
         res['story'] = False
         notes.append(f'πάνω από {STORY_MAX_S}″: ΔΕΝ μπαίνει σε story (βάλε "story": false στο item)')
