@@ -87,7 +87,7 @@ def main():
         for line in open(used, encoding='utf-8'):
             if f'md5={src_md5}' in line:
                 sys.exit(f'ΗΔΗ ΣΤΗΝ ΟΥΡΑ: η πηγή είναι το {line.split()[1]} (used_assets.txt). '
-                         'Μην το ξαναβάλεις· μετακίνησε την πηγή στο ΧΡΗΣΙΜΟΠΟΙΗΜΕΝΑ ή --force.')
+                         'Μην το ξαναβάλεις (ή --force αν πρέπει να ξαναμπεί).')
     taken = smm_fridays(a.repo)
     if a.date:
         d = date.fromisoformat(a.date)
