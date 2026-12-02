@@ -21,6 +21,19 @@ mkdir -p assets && cp logos/*.png assets/
 5. Μετά την έγκριση: `python3 make_queue.py out/weekN .. auto` (με `noreels` αν τα reels περιμένουν) → commit & push του repo → έλεγχος ότι τα raw URLs απαντούν 200.
 6. Ενημέρωση Sheet (artifact «Instagram 60 ημέρες») και του `claude/instagram-production.md`.
 
+## Reels στο beat με το `beatreel.py` (2/12/2026)
+Μοντάζ από clips και φωτογραφίες πάνω στη μουσική: κοπές ακριβώς στα beats, χτύπημα στο drop (punch-in + flash), slow-mo, speed ramps, split screen, τίτλοι λέξη-λέξη στο beat, end card με λογότυπο, iPhone HDR, −14 LUFS. Το χρησιμοποιεί το skill «beat-montage-reels» του claude.ai (εκεί είναι τα brand profiles και οι κανόνες)· δουλεύει και για πελάτες του okpublisher.
+```bash
+pip install -q --break-system-packages librosa fonttools
+python3 beatreel.py fonts                                  # ελληνικές γραμματοσειρές των brands
+python3 beatreel.py footage <clips/φωτο> --out analysis    # βαθμολογίες + contact sheets
+python3 beatreel.py music <mp3> --target 20 --out music.json
+python3 beatreel.py plan --footage analysis/footage.json --music music.json --brand <brand.json> --card --out plan.json
+python3 beatreel.py render plan.json [--scale 0.5]         # προεπισκόπηση / τελικό
+python3 beatreel.py check reel.mp4 --plan plan.json        # LUFS, true peak, κοπές στο beat, κείμενο πάνω σε πρόσωπα
+```
+Μουσική μόνο από το `music_library.json`. Κανένα βίντεο ή ήχος στο repo.
+
 ## Διπλότυπες φωτογραφίες
 `python3 dedupe_check.py <φάκελος με τα κατεβασμένα>` βρίσκει την ίδια φωτογραφία ανεβασμένη δύο φορές, μετονομασμένη ή ξανασυμπιεσμένη (WhatsApp, εξαγωγή Instagram), και όσες μοιάζουν με ήδη χρησιμοποιημένες (`used_assets.txt`, πεδίο `phash=`). Κάθε νέα γραμμή στο `used_assets.txt`: `<παρτίδα> <όνομα asset> phash=<hash της πηγής>`. Τα ακριβή διπλότυπα στο ίδιο το Drive τα καθαρίζει κάθε βράδυ το `dedupeMaterial` του Apps Script (publisher/Tidy.gs).
 
