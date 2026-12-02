@@ -562,12 +562,13 @@ def cmd_plan(a):
         else:
             seg['frame'] = 'face' if horizontal else 'center'
         on_drop = drop_i is not None and b0 == drop_i
+        # calm by default: hard cuts + a gentle push-in; the only hit is a flash on the drop
+        if c['kind'] == 'video':
+            seg['drift'] = 0.03
         if on_drop and a.pace != 'calm':
-            seg.update({'punch': True, 'flash': True})
-        elif e > 0.66 and down[b0] and si % 2 == 0 and a.pace != 'calm':
+            seg['flash'] = True
+        if on_drop and a.pace == 'hype':
             seg['punch'] = True
-        elif e <= 0.5 and c['kind'] == 'video':
-            seg['drift'] = 0.04
         if a.pace == 'calm' and si > 0:
             seg['xfade'] = round(min(0.4, dur / 4), 3)
         segs.append(seg)
@@ -1060,6 +1061,7 @@ def build_ass(plan, segs_abs, path):
     beats_abs = plan.get('_beat_abs', [])
     left, right = SAFE['left'] * k, W - SAFE['right'] * k
     maxw = right - left
+    card_bottom = None
     for tx in texts:
         st = tx.get('style', 'title')
         fk, size, bold, box = STYLE_DEF.get(st, STYLE_DEF['title'])
@@ -1086,8 +1088,12 @@ def build_ass(plan, segs_abs, path):
             y = H - SAFE['bottom'] * k - 30 * k - lh * len(ls) / 2
         elif pos in ('card', 'card_sub'):
             lb = card_layout(plan.get('brand', {}), tx.get('_card', {}), W, H)
-            y = lb['title_y'] if pos == 'card' else lb['sub_y']
-            y += lh * (len(ls) - 1) / 2
+            if pos == 'card':
+                y = lb['title_y'] + lh * (len(ls) - 1) / 2
+                card_bottom = y + lh * len(ls) / 2
+            else:  # below the title, however many lines it took
+                top = max(lb['sub_y'] - lh / 2, card_bottom + 22 * k) if card_bottom else lb['sub_y'] - lh / 2
+                y = top + lh * len(ls) / 2
         else:
             y = float(pos)
         cxm = (left + right) / 2
