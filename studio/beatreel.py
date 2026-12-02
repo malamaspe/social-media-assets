@@ -1077,7 +1077,7 @@ def build_ass(plan, segs_abs, path):
         lim = maxw - (28 * k if box else 0)
         size = fit_size(txt, fam, size, lim)
         ls = wrap(txt, fam, size, lim)
-        lh = size * 1.12
+        lh = size * em_ratio(font_file(fam)) * 1.32  # line pitch from the visible glyph size, not the ASS size
         pos = tx.get('pos', 'top')
         align = tx.get('align', 'left' if pos == 'bottom-left' else 'center')
         if pos == 'top':
@@ -1128,7 +1128,7 @@ def build_ass(plan, segs_abs, path):
                     e_end = times_w[wi + 1] if wi + 1 < len(toks) else t1
                     fade = '\\fad(0,160)' if wi == len(toks) - 1 else ''
                     lines.append(f"Dialogue: 1,{ass_time(times_w[wi])},{ass_time(e_end)},{st},,0,0,0,,"
-                                 f"{{\\an{an}\\pos({x:.0f},{ly:.0f}){fade}{col}}}{' '.join(parts)}")
+                                 f"{{\\an{an}\\pos({x:.0f},{ly:.0f})\\fs{size}{fade}{col}}}{' '.join(parts)}")
                 continue
             tag = f"\\an{an}\\pos({x:.0f},{ly:.0f})"
             if anim == 'pop':
@@ -1137,7 +1137,7 @@ def build_ass(plan, segs_abs, path):
                 tag = f"\\an{an}\\move({x:.0f},{ly + 36 * k:.0f},{x:.0f},{ly:.0f},0,260)\\fad(200,200)"
             elif anim == 'fade':
                 tag += '\\fad(250,250)'
-            tag += col
+            tag += f"\\fs{size}" + col  # the size computed above (custom size, heading_scale, fit) — not the style's default
             body = ' '.join(word_tag(wd, acc, accent, base) for wd, acc in toks)
             lines.append(f"Dialogue: 1,{ass_time(t0)},{ass_time(t1)},{st},,0,0,0,,{{{tag}}}{body}")
     with open(path, 'w', encoding='utf8') as f:
