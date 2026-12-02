@@ -22,13 +22,18 @@ mkdir -p assets && cp logos/*.png assets/
 6. Ενημέρωση Sheet (artifact «Instagram 60 ημέρες») και του `claude/instagram-production.md`.
 
 ## Reels στο beat με το `beatreel.py` (2/12/2026)
-Μοντάζ από clips και φωτογραφίες πάνω στη μουσική: κοπές ακριβώς στα beats, χτύπημα στο drop (punch-in + flash), slow-mo, speed ramps, split screen, τίτλοι λέξη-λέξη στο beat, end card με λογότυπο, iPhone HDR, −14 LUFS. Το χρησιμοποιεί το skill «beat-montage-reels» του claude.ai (εκεί είναι τα brand profiles και οι κανόνες)· δουλεύει και για πελάτες του okpublisher.
+Μοντάζ από clips και φωτογραφίες πάνω στη μουσική: κοπές ακριβώς στα beats, χτύπημα στο drop (punch-in + flash), slow-mo, speed ramps, split screen, τίτλοι λέξη-λέξη στο beat, end card με λογότυπο, iPhone HDR, −14 LUFS. Το χρησιμοποιεί το skill «beat-montage-reels» του claude.ai· δουλεύει και για πελάτες του okpublisher.
+
+**NDT και AMAZE DJs: υπερισχύουν ΠΑΝΤΑ οι κανόνες της παραγωγής** (απόφαση Πέτρου 2/12/2026). Το `beatreel.py` και το skill είναι μόνο βοήθημα για το μοντάζ (ίσως δεν κρατηθούν). Σε κάθε παραγωγή αποφασίζουν οι κανόνες και ο σχεδιασμός του `claude/instagram-production.md` (Project «Social Media»): χρώματα, γραμματοσειρές, γλώσσα, κλείσιμο του reel, CTA, μουσική, διάρκεια, ώρες, λεζάντες. Από εδώ παίρνουμε μόνο την τεχνική (ανάλυση clips και μουσικής, κοπές στο beat, render, check). Όπου διαφωνούν, ισχύει η παραγωγή, π.χ.:
+- Amaze: navy #212B49, χρυσό #C8A97E, ιβουάρ #F7F3EC, EB Garamond + Manrope (όχι ασημί). Το reel κλείνει με ένα από τα δύο outro (`logos/amaze_outro_1080x1920.mp4` / `logos/amaze_outro2_1080x1920.mp4`), εναλλάξ, χωρίς `--card` (βλ. `outro_seg` + `assemble` στο `examples/reel_2026_12b.py`).
+- NDT: κείμενα στα ελληνικά, #0D0D0F + #FF6A00, Fira Sans Extra Condensed + Fira Sans.
+- Reels ποτέ Παρασκευή, έως 5 hashtags, μουσική μόνο από το `music_library.json`.
 ```bash
 pip install -q --break-system-packages librosa fonttools
 python3 beatreel.py fonts                                  # ελληνικές γραμματοσειρές των brands
 python3 beatreel.py footage <clips/φωτο> --out analysis    # βαθμολογίες + contact sheets
 python3 beatreel.py music <mp3> --target 20 --out music.json
-python3 beatreel.py plan --footage analysis/footage.json --music music.json --brand <brand.json> --card --out plan.json
+python3 beatreel.py plan --footage analysis/footage.json --music music.json --brand <brand.json> --card --out plan.json   # Amaze: χωρίς --card (outro)
 python3 beatreel.py render plan.json [--scale 0.5]         # προεπισκόπηση / τελικό
 python3 beatreel.py check reel.mp4 --plan plan.json        # LUFS, true peak, κοπές στο beat, κείμενο πάνω σε πρόσωπα
 ```
