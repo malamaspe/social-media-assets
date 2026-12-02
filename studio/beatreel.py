@@ -623,19 +623,36 @@ class Source:
         cmd = ['ffmpeg', '-v', 'error', '-ss', f'{self.start:.3f}', '-i', info['path'], '-t', f'{length + 0.3:.3f}',
                '-an', '-vf', vf, '-f', 'rawvideo', '-']
         self.p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
-        self.k, self.cur = -1, None
+        self.k, self.cur, self.prev = -1, None, None
+        self._flow = {}
 
-    def at(self, t):
-        if self.still is not None:
-            return self.still
-        idx = int(round((t - self.start) * self.fps))
+    def _advance(self, idx):
         n = self.W * self.H * 3
         while self.k < idx:
             b = self.p.stdout.read(n)
             if len(b) < n:
                 break
+            self.prev = self.cur
             self.cur = np.frombuffer(b, np.uint8).reshape(self.H, self.W, 3)
             self.k += 1
+
+    def at(self, t, smooth=False):
+        """Frame at source time t. smooth=True builds in-between frames with optical flow, so slow motion
+        from 25/30 fps footage stays fluid instead of repeating frames."""
+        if self.still is not None:
+            return self.still
+        x = (t - self.start) * self.fps
+        if not smooth:
+            self._advance(int(round(x)))
+        else:
+            i0 = int(math.floor(x))
+            a = x - i0
+            if a < 0.12 or a > 0.88:
+                self._advance(i0 + (1 if a > 0.88 else 0))
+            else:
+                self._advance(i0 + 1)
+                if self.prev is not None and self.k == i0 + 1:
+                    return flow_inbetween(self.prev, self.cur, a, self._flow, i0)
         if self.cur is None:
             sys.exit(f"no frames from {self.info['path']} at {t:.2f}s (past the end?)")
         return self.cur
@@ -644,6 +661,30 @@ class Source:
         if self.still is None:
             self.p.stdout.close()
             self.p.kill()
+
+
+def flow_inbetween(f0, f1, a, cache, key):
+    """Frame at fraction a between f0 and f1 (both BGR), from bidirectional optical flow at quarter size."""
+    import cv2
+    h, w = f0.shape[:2]
+    if key not in cache:
+        cache.clear()
+        q = 4
+        g0 = cv2.cvtColor(cv2.resize(f0, (w // q, h // q), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
+        g1 = cv2.cvtColor(cv2.resize(f1, (w // q, h // q), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
+        dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
+        F01 = dis.calc(g0, g1, None)
+        F10 = dis.calc(g1, g0, None)
+        F01 = cv2.resize(F01, (w, h), interpolation=cv2.INTER_LINEAR) * q
+        F10 = cv2.resize(F10, (w, h), interpolation=cv2.INTER_LINEAR) * q
+        gx, gy = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
+        cache[key] = (F01, F10, gx, gy)
+    F01, F10, gx, gy = cache[key]
+    Ft0 = -(1 - a) * a * F01 + a * a * F10  # flow from the in-between frame back to f0 / on to f1
+    Ft1 = (1 - a) * (1 - a) * F01 - a * (1 - a) * F10
+    w0 = cv2.remap(f0, gx + Ft0[..., 0], gy + Ft0[..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    w1 = cv2.remap(f1, gx + Ft1[..., 0], gy + Ft1[..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    return cv2.addWeighted(w0, 1 - a, w1, a, 0)
 
 
 def face_path(info, t0, length, rot_size):
@@ -782,9 +823,10 @@ def seg_frames(seg, n, pre, ctx, t_abs0):
     shake = seg.get('shake')
     rng = np.random.default_rng(7)
     sx_s = sy_s = None
+    smooth = bool(seg.get('smooth', speed < 0.95 or bool(ramp)))
     for jj, st in enumerate(times):
         j = jj - pre
-        frame = loop_buf[round(st * info['fps'])] if looped else src.at(st)
+        frame = loop_buf[round(st * info['fps'])] if looped else src.at(st, smooth)
         t_rel = st - t_lo
         z = z0 * (1 + drift * max(0, j) / max(1, n))
         if punch and j >= 0:
@@ -1100,7 +1142,7 @@ def build_ass(plan, segs_abs, path):
         t0, t1 = float(tx['start']), float(tx['end'])
         tx['_band'] = (y - lh * len(ls) / 2, y + lh * len(ls) / 2)
         anim = tx.get('anim', 'pop')
-        wb = [b for b in beats_abs if t0 - 0.03 <= b < t1 - 0.2]
+        wb = [b for b in beats_abs if t0 - 0.03 <= b < t1 - 0.2][::max(1, int(tx.get('every', 1)))]  # every: beats per word
         widx = 0
         base = tx.get('color') or light
         for li, toks in enumerate(ls):
