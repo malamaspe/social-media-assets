@@ -4,8 +4,8 @@
 συμπληρώνει τη φόρμα στο https://www.amazedjs.gr/odigos-gamou/ (EN: https://www.amazedjs.gr/en/wedding-guide/)
 και παίρνει στο email τον προσωπικό του σύνδεσμο.
 
-Το πλάνο της καμπάνιας (τι posts, πότε, CTA, κανόνες) είναι στο έγγραφο του project «Social Media»
-`claude/instagram-production.md`, ενότητα «Καμπάνιες».
+Το πλάνο της καμπάνιας (τι posts, πόσο συχνά, CTA, κανόνες) είναι στο έγγραφο του project «Social Media»
+`claude/campaign-wedding-guide.md`. Συνεχής από τον Ιανουάριο 2027: κάτι για τον οδηγό «μια στο τόσο», κάθε μήνα.
 
 ## shots/
 
