@@ -9,7 +9,8 @@ make_queue.py, SMM_TIME).
 
 Χρήση:  python3 smm_reel.py <video.mp4> <NDT|AMAZE> <repo_root> <out_dir> [--from YYYY-MM-DD] [--date YYYY-MM-DD]
   - Διαλέγει την επόμενη Παρασκευή (από --from, προεπιλογή σήμερα) που δεν έχει ήδη reel SMM ΑΥΤΟΥ του brand
-    στην ουρά, ή την --date (πρέπει να είναι Παρασκευή).
+    στην ουρά, ή την --date (πρέπει να είναι Παρασκευή). Πολλά βίντεο ενός brand: τρέξε το με τη σειρά
+    (παλιότερο πρώτα) στο ίδιο <out_dir>· παίρνουν διαδοχικές Παρασκευές.
   - Γράφει <out_dir>/<BRAND>/<ημ/νία>_reel.mp4 (+ _reel_cover.jpg). Ξανακωδικοποιεί ΜΟΝΟ αν χρειάζεται:
     όχι H.264/AAC, όχι 1080×1920, πάνω από 45 MB (όριο Apps Script 50 MB για Drive/LinkedIn) ή ένταση
     εκτός -17…-11 LUFS (στόχος -14).
@@ -89,6 +90,9 @@ def main():
                 sys.exit(f'ΗΔΗ ΣΤΗΝ ΟΥΡΑ: η πηγή είναι το {line.split()[1]} (used_assets.txt). '
                          'Μην το ξαναβάλεις (ή --force αν πρέπει να ξαναμπεί).')
     taken = smm_fridays(a.repo, a.brand)
+    # 17/12: και όσα reels αυτού του brand έχουν ήδη ετοιμαστεί στο <out> (πολλά βίντεο σε μία εκτέλεση, πριν το make_queue)
+    if os.path.isdir(f'{a.out}/{a.brand}'):
+        taken |= {f[:10] for f in os.listdir(f'{a.out}/{a.brand}') if f.endswith('_reel.mp4')}
     if a.date:
         d = date.fromisoformat(a.date)
         assert d.weekday() == 4, f'{d} δεν είναι Παρασκευή'
