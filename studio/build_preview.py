@@ -45,8 +45,8 @@ for brand, label, color in [('NDT', 'NDT', '#FF6A00'), ('AMAZE', 'Amaze DJs', '#
         st = ''.join(f"<div class='stw'><div class='lbl'>Story</div><img class='st' src='{thumb(s)}' loading='lazy'></div>" for s in story)
         cap = html.escape(caps.get(f'{brand}|{d}', ''))
         tp, ts = times_for(times, brand, d)
-        if (caps.get(f'{brand}|{d}|reel') or {}).get('source') == 'smm':
-            tp = SMM_TIME
+        if (caps.get(f'{brand}|{d}|reel') or {}).get('source') == 'smm' or (kind == 'Reel' and dt.weekday() == 4):
+            tp = SMM_TIME  # 17/12: κάθε reel Παρασκευής 15:00
         parts.append(f"<article><div class='day'>{DAYS[dt.weekday()]} {dt.day}/{dt.month} <em>{kind} · {tp} · story {ts}</em></div>"
                      f"<div class='row'><div class='car'>{imgs}</div>{st}</div>"
                      f"<details><summary>Λεζάντα</summary><pre>{cap}</pre></details></article>")
