@@ -1,13 +1,15 @@
 """Reel του social media manager → έτοιμο για την ουρά (απόφαση Πέτρου 21/11).
 
 Ο SMM ανεβάζει τελικά mp4 στο Drive «ΥΛΙΚΟ SOCIAL MEDIA/ΝΕΑ REELS SMM/<NDT|AMAZE>».
-Κάθε Παρασκευή είναι ενός brand, εναλλάξ: NDT 18/12/2026, AMAZE 25/12, NDT 1/1/2027 κ.ο.κ.
-Το reel του SMM παίρνει τη θέση του post της ημέρας για το brand του και βγαίνει ΠΑΝΤΑ στις 15:00
-(και στα δύο brands, απόφαση Πέτρου 21/11· η ώρα μπαίνει από το make_queue.py, SMM_TIME).
+Από 17/12/2026 (απόφαση Πέτρου): ΚΑΘΕ Παρασκευή στις 15:00, κάθε brand παίρνει το επόμενο βίντεο του SMM
+που περιμένει (το παλιότερο πρώτα) — δηλαδή κάθε εβδομάδα όσο υπάρχουν βίντεο, και τα δύο brands την ίδια
+Παρασκευή αν έχουν και τα δύο (πριν: εναλλάξ ανά brand, NDT 18/12, AMAZE 25/12 …). Το reel του SMM παίρνει τη
+θέση του post της ημέρας για το brand του και βγαίνει ΠΑΝΤΑ στις 15:00 (απόφαση 21/11· η ώρα μπαίνει από το
+make_queue.py, SMM_TIME).
 
 Χρήση:  python3 smm_reel.py <video.mp4> <NDT|AMAZE> <repo_root> <out_dir> [--from YYYY-MM-DD] [--date YYYY-MM-DD]
-  - Διαλέγει την επόμενη Παρασκευή του brand (από --from, προεπιλογή σήμερα) που δεν έχει ήδη reel SMM στην ουρά,
-    ή την --date (πρέπει να είναι Παρασκευή του brand).
+  - Διαλέγει την επόμενη Παρασκευή (από --from, προεπιλογή σήμερα) που δεν έχει ήδη reel SMM ΑΥΤΟΥ του brand
+    στην ουρά, ή την --date (πρέπει να είναι Παρασκευή).
   - Γράφει <out_dir>/<BRAND>/<ημ/νία>_reel.mp4 (+ _reel_cover.jpg). Ξανακωδικοποιεί ΜΟΝΟ αν χρειάζεται:
     όχι H.264/AAC, όχι 1080×1920, πάνω από 45 MB (όριο Apps Script 50 MB για Drive/LinkedIn) ή ένταση
     εκτός -17…-11 LUFS (στόχος -14).
@@ -19,24 +21,22 @@
 import argparse, hashlib, json, os, re, subprocess, sys
 from datetime import date, timedelta
 
-ANCHOR = date(2026, 12, 18)          # Παρασκευή NDT· μετά εναλλάξ ανά εβδομάδα
+ANCHOR = date(2026, 12, 18)          # πρώτη Παρασκευή με reel SMM (NDT)
 MAX_MB = 45
 STORY_MAX_S = 60
 
 
-def brand_of(friday):
-    assert friday.weekday() == 4, f'{friday} δεν είναι Παρασκευή'
-    return 'NDT' if ((friday - ANCHOR).days // 7) % 2 == 0 else 'AMAZE'
-
-
-def smm_fridays(repo):
+def smm_fridays(repo, brand):
+    """Παρασκευές που έχουν ήδη reel SMM για αυτό το brand (17/12: κάθε brand χωριστά)."""
     q = json.load(open(f'{repo}/queue.json'))
-    return {i['publish_at'][:10] for i in q['items'] if i.get('type') == 'REEL' and i.get('source') == 'smm'}
+    return {i['publish_at'][:10] for i in q['items']
+            if i.get('type') == 'REEL' and i.get('source') == 'smm' and i['id'].startswith(brand + '-')}
 
 
-def next_friday(brand, start, taken):
-    d = start + timedelta(days=(4 - start.weekday()) % 7)
-    while d < ANCHOR or brand_of(d) != brand or d.isoformat() in taken:
+def next_friday(start, taken):
+    d = max(start, ANCHOR)
+    d = d + timedelta(days=(4 - d.weekday()) % 7)
+    while d.isoformat() in taken:
         d += timedelta(days=7)
     return d
 
@@ -88,12 +88,13 @@ def main():
             if f'md5={src_md5}' in line:
                 sys.exit(f'ΗΔΗ ΣΤΗΝ ΟΥΡΑ: η πηγή είναι το {line.split()[1]} (used_assets.txt). '
                          'Μην το ξαναβάλεις (ή --force αν πρέπει να ξαναμπεί).')
-    taken = smm_fridays(a.repo)
+    taken = smm_fridays(a.repo, a.brand)
     if a.date:
         d = date.fromisoformat(a.date)
-        assert brand_of(d) == a.brand, f'{d} είναι Παρασκευή {brand_of(d)}, όχι {a.brand}'
+        assert d.weekday() == 4, f'{d} δεν είναι Παρασκευή'
+        assert d.isoformat() not in taken, f'{d}: υπάρχει ήδη reel SMM {a.brand}'
     else:
-        d = next_friday(a.brand, date.fromisoformat(a.start) if a.start else date.today(), taken)
+        d = next_friday(date.fromisoformat(a.start) if a.start else date.today(), taken)
     info = probe(a.video)
     loud = lufs(a.video) if info['acodec'] else None
     notes = []
