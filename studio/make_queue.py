@@ -6,6 +6,7 @@ ATH = ZoneInfo('Europe/Athens')
 REPO_RAW = 'https://raw.githubusercontent.com/malamaspe/social-media-assets/main/'
 TIMES = {'NDT': ('20:00', '20:05'), 'AMAZE': ('21:00', '21:05')}
 # Reels του SMM ("source": "smm"): ΠΑΝΤΑ Παρασκευή 15:00 και στα δύο brands (απόφαση Πέτρου 21/11).
+# Από 17/12: και δικό μας reel Παρασκευής (όταν ο SMM δεν έχει βίντεο για εκείνο το brand) βγαίνει 15:00.
 # Παίρνουν τη θέση του post της ημέρας του brand· το story της ημέρας μένει στις :05 του κανονικού ωραρίου.
 SMM_TIME = '15:00'
 # Ώρες κοινού (απόφαση Πέτρου 26/11): αν υπάρχει <week_dir>/times.json (από το studio/audience_times.py, με βάση την
@@ -96,7 +97,8 @@ def build(week_dir, repo_dir, month_folder, skip_reels=False):
             elif os.path.exists(reel):
                 shutil.copy(reel, dst)
                 meta = caps.get(f'{brand}|{d}|reel') or {}
-                t_reel = SMM_TIME if meta.get('source') == 'smm' else tp
+                # 17/12: κάθε reel Παρασκευής βγαίνει 15:00 — του SMM ή δικό μας όταν ο SMM δεν έχει βίντεο (απόφαση Πέτρου)
+                t_reel = SMM_TIME if (meta.get('source') == 'smm' or date.fromisoformat(d).weekday() == 4) else tp
                 it = {'id': f'{brand}-{d}-post', 'account': brand, 'type': 'REEL', 'publish_at': at(d, t_reel),
                       'video': url(reel), 'caption': caps[f'{brand}|{d}']}
                 it.update({k: meta[k] for k in REEL_META if meta.get(k)})
