@@ -99,8 +99,9 @@ def build(week_dir, repo_dir, month_folder, skip_reels=False):
                 meta = caps.get(f'{brand}|{d}|reel') or {}
                 # 17/12: κάθε reel Παρασκευής βγαίνει 15:00 — του SMM ή δικό μας όταν ο SMM δεν έχει βίντεο (απόφαση Πέτρου)
                 t_reel = SMM_TIME if (meta.get('source') == 'smm' or date.fromisoformat(d).weekday() == 4) else tp
+                # 18/12: ΟΧΙ trial reels (απόφαση Πέτρου) — όλα κανονικά, και στους followers
                 it = {'id': f'{brand}-{d}-post', 'account': brand, 'type': 'REEL', 'publish_at': at(d, t_reel),
-                      'video': url(reel), 'caption': caps[f'{brand}|{d}']}
+                      'video': url(reel), 'caption': caps[f'{brand}|{d}'], 'trial': False}
                 it.update({k: meta[k] for k in REEL_META if meta.get(k)})
                 if meta.get('story') is False:
                     it['story'] = False
@@ -112,6 +113,16 @@ def build(week_dir, repo_dir, month_folder, skip_reels=False):
                 if os.path.exists(cover):
                     shutil.copy(cover, dst); it['cover'] = url(cover)
                 items.append(it)
+                # 18/12: reel πάνω από 60″ → story από το reel_story.py (πρώτα 56″ + κάρτα), 15′ μετά το reel.
+                # Τα reels έως 60″ τα βάζει σε story μόνο του το Apps Script (ίδιο id «-reelstory»).
+                rs = f'{week_dir}/{brand}/{d}_reelstory.mp4'
+                if os.path.exists(rs):
+                    shutil.copy(rs, dst)
+                    t_rs = (datetime.fromisoformat(it['publish_at']) + timedelta(minutes=15)).isoformat()
+                    items.append({'id': f'{brand}-{d}-reelstory', 'account': brand, 'type': 'STORY', 'publish_at': t_rs,
+                                  'video': url(rs), 'from_reel': it['id'],
+                                  'caption': f"(story από το reel {it['id']}, πρώτα 56″ + κάρτα «ολόκληρο στο προφίλ»)"})
+                    it['story'] = False
             elif posts:
                 for p in posts:
                     shutil.copy(p, dst)

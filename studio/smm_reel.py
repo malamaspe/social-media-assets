@@ -14,7 +14,8 @@ make_queue.py, SMM_TIME).
   - Γράφει <out_dir>/<BRAND>/<ημ/νία>_reel.mp4 (+ _reel_cover.jpg). Ξανακωδικοποιεί ΜΟΝΟ αν χρειάζεται:
     όχι H.264/AAC, όχι 1080×1920, πάνω από 45 MB (όριο Apps Script 50 MB για Drive/LinkedIn) ή ένταση
     εκτός -17…-11 LUFS (στόχος -14).
-  - Τυπώνει JSON με ημερομηνία, διάρκεια και "story": false αν είναι πάνω από 60″ (όριο story).
+  - Τυπώνει JSON με ημερομηνία και διάρκεια. Πάνω από 60″ (όριο story): "story": false και φτιάχνει
+    <ημ/νία>_reelstory.mp4 (reel_story.py, πρώτα 56″ + κάρτα) που το make_queue.py βάζει σε story 15′ μετά.
 Μετά: captions.json στο <out_dir> με '<BRAND>|<ημ/νία>' (λεζάντα) και '<BRAND>|<ημ/νία>|reel'
 ({"source": "smm", "title", "yt_title", "yt_description", "tiktok_caption", "yt_tags"}) και
 `python3 make_queue.py <out_dir> <repo_root> auto` → αντικαθιστά το post <BRAND>-<ημ/νία>-post.
@@ -131,8 +132,14 @@ def main():
            'mb': round(out['mb'], 1), 'source_lufs': loud, 'source_md5': src_md5, 'notes': notes,
            'used_assets_line': f'smm {a.brand}-{d.isoformat()}-post md5={src_md5}'}
     if out['dur'] > STORY_MAX_S:
+        # 18/12 (αίτημα Πέτρου): κάθε reel βγαίνει ΚΑΙ σε story. Πάνω από 60″ (όριο story) → story από το
+        # reel_story.py (πρώτα 56″ + κάρτα «ολόκληρο στο προφίλ»)· το make_queue.py το βάζει 15′ μετά το reel.
         res['story'] = False
-        notes.append(f'πάνω από {STORY_MAX_S}″: ΔΕΝ μπαίνει σε story (βάλε "story": false στο item)')
+        rs = dst.replace('_reel.mp4', '_reelstory.mp4')
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'reel_story.py'),
+                        dst, a.brand, rs], check=True)
+        res['reelstory'] = rs
+        notes.append(f'πάνω από {STORY_MAX_S}″: story = πρώτα 56″ + κάρτα ({os.path.basename(rs)})')
     if out['dur'] < 3:
         sys.exit('Κάτω από 3″: το Instagram δεν το δέχεται ως reel.')
     print(json.dumps(res, ensure_ascii=False, indent=1))
