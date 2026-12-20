@@ -2342,6 +2342,340 @@
    "trial": false
   },
   {
+   "id": "AMAZE-2027-01-01-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-01T18:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-01_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-01_story_01.mp4",
+   "music": "Copper Nights — Pink_Sound"
+  },
+  {
+   "id": "NDT-2027-01-01-post",
+   "account": "NDT",
+   "type": "IMAGE",
+   "publish_at": "2027-01-01T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-01_post_01.jpg"
+   ],
+   "caption": "Καλή χρονιά! 🥂✨\n\nΕυχαριστούμε όσους μας εμπιστεύτηκαν τον ήχο, το φως και τη μουσική των εκδηλώσεών τους το 2026.\n\nΓια το 2027 σας ευχόμαστε υγεία, δημιουργία και πολλές βραδιές που θα θυμάστε. Εμείς θα είμαστε πίσω από τις κονσόλες, όπως πάντα.\n\nΧρόνια πολλά από όλη την ομάδα της NDT!\n\n#καλήχρονιά #2027 #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "NDT-2027-01-01-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-01T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-01_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-01_story_01.mp4",
+   "music": "Club — MiroMaxMusic"
+  },
+  {
+   "id": "NDT-2027-01-02-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-02T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-02_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-02_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-02_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-02_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-02_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-02_post_06.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-02_post_07.jpg"
+   ],
+   "caption": "Το 2027 μόλις ξεκίνησε. Το ημερολόγιο των εταιρικών events όμως έχει ήδη σχήμα. 🗓️\n\n1. Ιανουάριος–Φεβρουάριος: κοπή πίτας και ετήσιοι χοροί\n2. Άνοιξη: συνέδρια, ημερίδες, παρουσιάσεις, εγκαίνια\n3. Καλοκαίρι: υπαίθρια, γιορτές λήξης, πάρτι\n4. Φθινόπωρο: συνέδρια και εκθέσεις\n5. Δεκέμβριος: χριστουγεννιάτικα πάρτι\n\nΌσο νωρίτερα ξέρουμε τι ετοιμάζεις, τόσο καλύτερα σχεδιάζονται ήχος, φως και πρόγραμμα.\n\nΑποθήκευσέ το για τον προγραμματισμό της χρονιάς 📌\n\n#εταιρικάevents #οργάνωσηεκδηλώσεων #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-02-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-02T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-02_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-02_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-02_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-02_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-02_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-02_post_06.jpg"
+   ],
+   "caption": "Ο χειμώνας δεν είναι μόνο για οργάνωση γάμων. Είναι και για γάμους! ❄️🤍\n\n1. Τα φώτα λάμπουν από την πρώτη στιγμή, γιατί νυχτώνει νωρίς\n2. Η πίστα είναι η καρδιά της αίθουσας\n3. Το πρόγραμμα δεν εξαρτάται από τον καιρό\n4. Μωβ, ροζ και χρυσό κάνουν την αίθουσα ζεστή και γιορτινή\n\nΣκέφτεστε χειμωνιάτικο γάμο; Στείλτε μας μήνυμα.\n\n—\n\nWinter isn’t just for wedding planning. It’s for weddings too! ❄️🤍\n\n1. The lights shine from the very start, because it gets dark early\n2. The dance floor is the heart of the room\n3. Your timeline doesn’t depend on the weather\n4. Purple, pink and gold make the room warm and festive\n\nThinking of a winter wedding? Send us a message.\n\n#winterwedding #χειμωνιάτικοςγάμος #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-02-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-02T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-02_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-02_story_01.mp4",
+   "music": "Upbeat Corporate Optimistic Strategy — alexrockbeat"
+  },
+  {
+   "id": "AMAZE-2027-01-02-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-02T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-02_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-02_story_01.mp4",
+   "music": "Funk Funky Music — Poradovskyi"
+  },
+  {
+   "id": "NDT-2027-01-03-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-03T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-03_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-03_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-03_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-03_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-03_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-03_post_06.jpg"
+   ],
+   "caption": "Κυριακή και μια ιδέα για το επόμενο εταιρικό πάρτι: karaoke! 🎤🎶\n\nΤι χρειάζεται για να πετύχει:\n1. Ασύρματα μικρόφωνα, δοκιμασμένα, και δύο για ντουέτα\n2. Οθόνη με τους στίχους εκεί που τη βλέπει ο τραγουδιστής\n3. Τα τραγούδια της ομάδας σου έτοιμα από πριν\n4. Έναν DJ που κρατάει τον ρυθμό ανάμεσα στους τραγουδιστές\n\nΠοιος συνάδελφος θα έπαιρνε πρώτος το μικρόφωνο; Κάνε του tag 👇\n\n#karaoke #εταιρικόπάρτι #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-03-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-03T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-03_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-03_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-03_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-03_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-03_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-03_post_06.jpg"
+   ],
+   "caption": "Πόσο θα κοστίσει τελικά ο γάμος σας; 💍 Φτιάξαμε ένα δωρεάν εργαλείο για να το ξέρετε από την αρχή.\n\nΟ οδηγός κοστολόγησης γάμου της Amaze DJs:\n✔️ για κάθε έξοδο γράφετε έως 3 προσφορές\n✔️ τις συγκρίνει με την τιμή, τα αστέρια Google και τη δική σας εντύπωση, και σας προτείνει\n✔️ βλέπετε το σύνολο απέναντι στον προϋπολογισμό σας: τι κλείσατε, τι μένει\n✔️ συμβουλές για το τι να ρωτήσετε κάθε συνεργάτη\n✔️ στο κινητό σας, στα ελληνικά ή στα αγγλικά\n\nΕίναι προσωπικός: συμπληρώνετε μια σύντομη φόρμα και τον παίρνετε στο email σας.\n\n🎁 Δωρεάν οδηγός κοστολόγησης γάμου: συμπληρώστε τη σύντομη φόρμα και τον παίρνετε στο email σας. 🔗 Link στο bio · amazedjs.gr/odigos-gamou\n\n—\n\nHow much will your wedding really cost? 💍 We built a free tool so you know from day one.\n\nThe Amaze DJs wedding budget guide:\n✔️ add up to 3 quotes for every expense\n✔️ it compares them by price, Google stars and your own impression, and makes a suggestion\n✔️ see your total against your budget: what’s booked, what’s left\n✔️ tips on what to ask every vendor\n✔️ on your phone, in Greek or English\n\nIt’s personal: fill in a short form and get it by email.\n\n🎁 Free wedding budget guide: fill in the short form and get it by email. 🔗 Link in bio · amazedjs.gr/en/wedding-guide\n\n#κοστολόγησηγάμου #weddingbudget #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-03-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-03T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-03_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-03_story_01.mp4",
+   "music": "Jungle Waves — DIMMYSAD"
+  },
+  {
+   "id": "AMAZE-2027-01-03-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-03T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-03_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-03_story_01.mp4",
+   "music": "Infinity Love — LumineWave"
+  },
+  {
+   "id": "NDT-2027-01-04-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-04T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-04_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-04_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-04_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-04_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-04_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-04_post_06.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-04_post_07.jpg"
+   ],
+   "caption": "Ιανουάριος και Φεβρουάριος: η εποχή των ετήσιων χορών. 💃🕺\n\nΤι χρειάζεται για να πετύχει ο χορός του συλλόγου:\n1. Ήχος για μπάντα και DJ, χωρίς κενά στις αλλαγές\n2. Ασύρματο μικρόφωνο για ομιλίες και ευχαριστίες\n3. Μικρόφωνο, μουσική και φως για την κλήρωση\n4. Φως στο τραπέζι για την κοπή της πίτας\n5. Τεχνικό από την αρχή ως το τέλος\n\nΣτείλε μας ημερομηνία, χώρο και πρόγραμμα.\n\n#ετήσιοςχορός #σύλλογοι #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-04-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-04T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-04_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-04_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-04_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-04_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-04_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-04_post_06.jpg"
+   ],
+   "caption": "Μια πίστα, τέσσερις γενιές. 💃🕺\n\n1. Τα παιδιά νωρίς, πριν κουραστούν\n2. Τα ελληνικά κλασικά για παππούδες και γιαγιάδες\n3. Τα 80s και τα 90s για τους γονείς\n4. Νέα κομμάτια και τα τραγούδια της παρέας σας, όταν η πίστα θέλει ενέργεια\n\nΤο μυστικό; Η σειρά. Κάθε γενιά βρίσκει τη στιγμή της και κανείς δεν μένει στο τραπέζι.\n\n—\n\nOne dance floor, four generations. 💃🕺\n\n1. The kids early, before they get tired\n2. Greek classics for the grandparents\n3. 80s and 90s hits for the parents\n4. New tracks and your crew’s songs when the floor wants energy\n\nThe secret? The order. Every generation gets its moment and nobody stays seated.\n\n#weddingmusic #weddingdancefloor #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-04-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-04T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-04_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-04_story_01.mp4",
+   "music": "Music Promotion — MiroMaxMusic"
+  },
+  {
+   "id": "AMAZE-2027-01-04-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-04T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-04_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-04_story_01.mp4",
+   "music": "Upbeat Pop — ViacheslavStarostin"
+  },
+  {
+   "id": "NDT-2027-01-05-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-05T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-05_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-05_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-05_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-05_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-05_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-05_post_06.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-05_post_07.jpg"
+   ],
+   "caption": "Ένα σφύριγμα στο μικρόφωνο και όλη η αίθουσα κλείνει τα αυτιά της. 🎤🔊\n\nΓιατί γίνεται: το μικρόφωνο «ακούει» το ηχείο και ο ήχος κάνει κύκλο μέχρι να σφυρίξει.\n\nΠώς το προλαβαίνουμε:\n1. Τα ηχεία μπροστά από τα μικρόφωνα, ποτέ πίσω\n2. Ο ομιλητής δεν περπατά προς τα ηχεία\n3. Το μικρόφωνο κοντά στο στόμα\n4. Soundcheck εκεί που θα σταθεί ο ομιλητής\n\nΤο έχεις ζήσει σε κάποια εκδήλωση; 😅\n\n#feedback #μικρόφωνα #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-05-post",
+   "account": "AMAZE",
+   "type": "IMAGE",
+   "publish_at": "2027-01-05T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-05_post_01.jpg"
+   ],
+   "caption": "«Ο Πέτρος ήταν απλά καταπληκτικός! Η μουσική επιλογή ήταν προσεγμένη και κάλυψε όλα τα γούστα των καλεσμένων, κρατώντας την πίστα γεμάτη μέχρι το τέλος.»\n— Alexandros, Google review ⭐⭐⭐⭐⭐\n\nΕυχαριστούμε, Alexandros! Μια πίστα γεμάτη ως το τέλος είναι ο στόχος σε κάθε γάμο.\n\n—\n\n“Petros was simply amazing! The music was carefully chosen, suited every guest’s taste and kept the dance floor full until the end.”\n— Alexandros, Google review\n\nThank you, Alexandros! A full dance floor until the very end is our goal at every wedding.\n\n#weddingreview #happycouple #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-05-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-05T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-05_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-05_story_01.mp4",
+   "music": "Corporate Music — HitsLab"
+  },
+  {
+   "id": "AMAZE-2027-01-05-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-05T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-05_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-05_story_01.mp4",
+   "music": "Stylish Funk Smooth Party — MiroMaxMusic"
+  },
+  {
+   "id": "AMAZE-2027-01-06-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-06T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-06_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-06_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-06_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-06_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-06_post_05.jpg"
+   ],
+   "caption": "Το παιχνίδι με τα παπούτσια: ποιος ξέρει καλύτερα τον άλλον; 👠👞\n\nΤο ζευγάρι κάθεται πλάτη με πλάτη και κρατάει ένα παπούτσι του καθενός. Σε κάθε ερώτηση σηκώνουν το παπούτσι εκείνου που ταιριάζει η απάντηση. Ο DJ κάνει τις ερωτήσεις στο μικρόφωνο και η μουσική κρατάει τον ρυθμό.\n\nΕσείς ποια ερώτηση θα κάνατε; 👇\n\nΧρόνια πολλά σε όσους γιορτάζουν σήμερα!\n\n—\n\nThe shoe game: who knows who best? 👠👞\n\nThe couple sits back to back, each holding one of their own shoes and one of their partner’s. For every question they raise the shoe of whoever the answer fits. The DJ asks the questions on the mic and the music keeps the beat.\n\nWhat question would you ask? 👇\n\n#shoegame #weddinggames #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "AMAZE-2027-01-06-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-06T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-06_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-06_story_01.mp4",
+   "music": "Romantic — andriig"
+  },
+  {
+   "id": "NDT-2027-01-06-post",
+   "account": "NDT",
+   "type": "IMAGE",
+   "publish_at": "2027-01-06T22:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-06_post_01.jpg"
+   ],
+   "caption": "«Άψογη συνεργασία, γρήγορη και άμεση εξυπηρέτηση. Η καλύτερη ομάδα για την εκδήλωσή σας.»\n— Nikos, Google review ⭐⭐⭐⭐⭐\n\nΕυχαριστούμε, Nikos! Η γρήγορη απάντηση είναι το πρώτο βήμα κάθε καλής εκδήλωσης.\n\nΧρόνια πολλά σε όσους γιορτάζουν σήμερα!\n\n#googlereview #τεχνικήκάλυψη #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "NDT-2027-01-06-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-06T22:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-06_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-06_story_01.mp4",
+   "music": "Ambient House — Kulakovka"
+  },
+  {
+   "id": "NDT-2027-01-07-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-07T20:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-07_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-07_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-07_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-07_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-07_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-07_post_06.jpg"
+   ],
+   "caption": "Ο ομιλητής που γυρίζει την πλάτη στο κοινό για να δει το slide. Το clicker που δεν αλλάζει σελίδα. Η ομιλία που ξέφυγε είκοσι λεπτά. Γνωστές εικόνες; 🎤\n\n4 εργαλεία που τα λύνουν:\n1. Confidence monitor μπροστά στον ομιλητή\n2. Clicker δοκιμασμένο, και ένα εφεδρικό\n3. Καταγραφή ήχου απευθείας από την κονσόλα\n4. Ρολόι χρόνου που βλέπει μόνο ο ομιλητής\n\nΣτείλε μας DM με χώρο και πρόγραμμα.\n\n#συνέδρια #ημερίδες #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "NDT-2027-01-07-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-07T20:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-07_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-07_story_01.mp4",
+   "music": "Aesthetic Instrumental — Sub_Clair"
+  },
+  {
+   "id": "AMAZE-2027-01-07-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-07T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-07_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-07_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-07_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-07_post_04.jpg"
+   ],
+   "caption": "Τα μεγάλα έξοδα του γάμου τα θυμούνται όλοι. Τα μικρά είναι αυτά που «ξεφεύγουν». 🕯️💍\n\n1. Λαμπάδες και στέφανα\n2. Κουφέτα\n3. Το στρώσιμο του κρεβατιού\n4. Δώρα για τους κουμπάρους\n5. Φιλοδωρήματα\n\nΓράψτε τα από την αρχή και ο προϋπολογισμός σας δεν θα έχει εκπλήξεις.\n\n🎁 Δωρεάν οδηγός κοστολόγησης γάμου: συμπληρώστε τη σύντομη φόρμα και τον παίρνετε στο email σας. 🔗 Link στο bio · amazedjs.gr/odigos-gamou\n\n—\n\nEveryone remembers the big wedding costs. It’s the small ones that slip through. 🕯️💍\n\n1. Candles and wedding crowns\n2. Sugared almonds\n3. The bed-making tradition\n4. Gifts for your koumbaroi\n5. Tips\n\nAdd them from the start and your budget won’t hold any surprises.\n\n🎁 Free wedding budget guide: fill in the short form and get it by email. 🔗 Link in bio · amazedjs.gr/en/wedding-guide\n\n#κοστολόγησηγάμου #weddingbudget #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "AMAZE-2027-01-07-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-07T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-07_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-07_story_01.mp4",
+   "music": "Piano and Strings — zec53"
+  },
+  {
    "id": "AMAZE-2027-01-08-post",
    "account": "AMAZE",
    "type": "REEL",
@@ -2359,6 +2693,21 @@
    "trial": false
   },
   {
+   "id": "NDT-2027-01-08-post",
+   "account": "NDT",
+   "type": "REEL",
+   "publish_at": "2027-01-08T15:00:00+02:00",
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-08_reel.mp4",
+   "caption": "Από το μεσημέρι ως τα μεσάνυχτα, στο ίδιο σημείο. 🎛️☀️🌙\n\nΤο στήσιμο ξεκινά με το φως της μέρας: truss, ηχεία, LED panels, κονσόλες. Όταν πέφτει ο ήλιος, τα φώτα αναλαμβάνουν και ο δρόμος γίνεται πίστα.\n\nΉχος, φως και τεχνική κάλυψη για υπαίθρια events. Στείλε μας DM για το δικό σου.\n\n#streetparty #υπαίθριαevents #NDT #eventproduction #θεσσαλονίκη",
+   "trial": false,
+   "title": "Από το μεσημέρι στα μεσάνυχτα",
+   "yt_title": "Street party από το μεσημέρι στα μεσάνυχτα: ήχος & φως στον δρόμο | NDT #Shorts",
+   "yt_description": "Ένα street party από το μεσημέρι ως τα μεσάνυχτα στο ίδιο σημείο. Το στήσιμο ξεκινά με το φως της μέρας: truss, ηχεία, LED panels, κονσόλες. Όταν πέφτει ο ήλιος, τα φώτα αναλαμβάνουν και ο δρόμος γίνεται πίστα. Ήχος, φωτισμός και τεχνική κάλυψη για υπαίθρια events από την NDT Event Production.\nΕτοιμάζεις event στη Θεσσαλονίκη; Στείλε μας μήνυμα στο Instagram @newdjsteam.\n\n#streetparty #eventproduction #θεσσαλονίκη",
+   "tiktok_caption": "Από το μεσημέρι στα μεσάνυχτα, στο ίδιο σημείο ☀️🌙 Το στήσιμο, ο κόσμος, τα φώτα. #streetparty #eventproduction #θεσσαλονίκη #NDT",
+   "yt_tags": "NDT Event Production, New DJs Team, street party, υπαίθρια events, υπαίθριο πάρτι, ήχος για events, φωτισμός events, event lighting, LED panels, truss, DJ set, Θεσσαλονίκη, Thessaloniki, event production, τεχνική κάλυψη, ενοικίαση ήχου, ενοικίαση φωτισμού, sound and light, outdoor event, block party, πάρτι στον δρόμο, DJ Θεσσαλονίκη, events Θεσσαλονίκη",
+   "cover": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-08_reel_cover.jpg"
+  },
+  {
    "id": "AMAZE-2027-01-08-reelstory",
    "account": "AMAZE",
    "type": "STORY",
@@ -2366,6 +2715,359 @@
    "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-08_reelstory.mp4",
    "from_reel": "AMAZE-2027-01-08-post",
    "caption": "(story από το reel AMAZE-2027-01-08-post, πρώτα 56″ + κάρτα «ολόκληρο στο προφίλ»)"
+  },
+  {
+   "id": "AMAZE-2027-01-08-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-08T18:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-08_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-08_story_01.mp4",
+   "music": "Lifestyle Instrumental — Sub_Clair"
+  },
+  {
+   "id": "NDT-2027-01-08-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-08T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-08_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-08_story_01.mp4",
+   "music": "Running Night — Alex_MakeMusic"
+  },
+  {
+   "id": "NDT-2027-01-09-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-09T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-09_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-09_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-09_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-09_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-09_post_05.jpg"
+   ],
+   "caption": "Το κοινό βλέπει μόνο το τελευταίο καρέ. 📦➡️🎶\n\n1. Ο εξοπλισμός ετοιμάζεται στην αποθήκη\n2. Φόρτωση και δρόμος\n3. Στήσιμο: ηχεία, truss, καλώδια\n4. Όλα στη θέση τους, soundcheck\n5. Showtime\n\nΠοιο καρέ σού αρέσει περισσότερο; Γράψε μας τον αριθμό 👇\n\n#crewlife #behindthescenes #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-09-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-09T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-09_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-09_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-09_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-09_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-09_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-09_post_06.jpg"
+   ],
+   "caption": "Βιολί στο κοκτέιλ, παραδοσιακά όργανα στο γλέντι και DJ για το πάρτι: γίνονται όλα μαζί; Γίνονται! 🎻🎶\n\n1. Ένα όργανο στην υποδοχή κάνει την αρχή αξέχαστη\n2. Ζωντανά παραδοσιακά για τους χορούς της οικογένειας\n3. Ο DJ «δένει» τα live σετ χωρίς κενά\n4. Ένας ήχος για όλους, με συνεννόηση από πριν\n\n—\n\nA violin at cocktail hour, traditional musicians for the glendi and a DJ for the party: can it all work together? It can! 🎻🎶\n\n1. One instrument at the welcome makes the start unforgettable\n2. Live traditional music for the family dances\n3. The DJ ties the live sets together with no gaps\n4. One sound for everyone, agreed in advance\n\n#livemusic #weddingentertainment #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-09-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-09T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-09_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-09_story_01.mp4",
+   "music": "Luxury Instrumental — Sub_Clair"
+  },
+  {
+   "id": "AMAZE-2027-01-09-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-09T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-09_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-09_story_01.mp4",
+   "music": "Beautiful Uplifting — Twisterium"
+  },
+  {
+   "id": "NDT-2027-01-10-post",
+   "account": "NDT",
+   "type": "IMAGE",
+   "publish_at": "2027-01-10T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-10_post_01.jpg"
+   ],
+   "caption": "Ηχεία και φώτα έτοιμα σε μια ταράτσα με θέα το λιμάνι, λίγο πριν πέσει ο ήλιος. 🌇\n\nΤαράτσες, αυλές, παραλίες, πλατείες: σε κάθε σημείο της πόλης ο ήχος και το φως στήνονται αλλιώς. Αυτό κάνει κάθε event διαφορετικό.\n\nΣε ποιο σημείο της Θεσσαλονίκης θα έκανες το επόμενο event;\n\n#rooftopparty #λιμάνιθεσσαλονίκης #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-10-post",
+   "account": "AMAZE",
+   "type": "IMAGE",
+   "publish_at": "2027-01-10T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-10_post_01.jpg"
+   ],
+   "caption": "Κάτω από χιλιάδες φωτάκια, δίπλα στη θάλασσα. ✨🌊\n\nΜια στιγμή πριν ανοίξει η πίστα, όταν όλα είναι έτοιμα και η βραδιά μόλις ξεκινά.\n\nΚαλή Κυριακή!\n\n—\n\nUnder a thousand little lights, by the sea. ✨🌊\n\nA moment before the dance floor opens, when everything is ready and the night is just beginning.\n\nHappy Sunday!\n\n#beachwedding #weddinglights #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-10-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-10T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-10_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-10_story_01.mp4",
+   "music": "Fashion Instrumental — Sub_Clair"
+  },
+  {
+   "id": "AMAZE-2027-01-10-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-10T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-10_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-10_story_01.mp4",
+   "music": "Copper Nights — Pink_Sound"
+  },
+  {
+   "id": "NDT-2027-01-11-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-11T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-11_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-11_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-11_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-11_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-11_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-11_post_06.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-11_post_07.jpg"
+   ],
+   "caption": "Νοικιάζεις μόνο τον εξοπλισμό ή φέρνεις και τεχνικό; 🔊🎛️\n\n✅ Αρκεί η ενοικίαση: μία ομιλία, μουσική στο background, γνωστός χώρος και κάποιος δικός σου που έχει ξαναστήσει ηχεία.\n✅ Αξίζει ο τεχνικός: πολλοί ομιλητές, live, ασύρματα, εξωτερικός χώρος.\n✅ Ολόκληρη παραγωγή: ήχος, φως, εικόνα και πρόγραμμα από μία ομάδα.\n\nΟ τεχνικός μένει όλη τη βραδιά και μαζεύει στο τέλος. Εσύ ασχολείσαι μόνο με τους καλεσμένους σου.\n\nΡώτα μας με DM τι υπάρχει για την ημερομηνία σου.\n\n#ενοικίασηήχου #ενοικίασηεξοπλισμού #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-11-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-11T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-11_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-11_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-11_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-11_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-11_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-11_post_06.jpg"
+   ],
+   "caption": "Πολιτικός γάμος ή τελετή σε εξωτερικό χώρο; Η μουσική της τελετής γράφεται στιγμή-στιγμή. 🤍\n\n1. Η είσοδος: ένα κομμάτι που κρατάει όσο ο διάδρομος\n2. Οι όρκοι: χαμηλή μουσική ή σιωπή, και μικρόφωνο για κάθε λέξη\n3. Οι υπογραφές: μια ήρεμη μελωδία\n4. Η έξοδος: κάτι χαρούμενο για την πρώτη σας βόλτα ως ζευγάρι\n\n—\n\nA civil wedding or an outdoor ceremony? Ceremony music is written moment by moment. 🤍\n\n1. The walk down the aisle: a piece that lasts as long as the walk\n2. The vows: soft music or silence, and a mic for every word\n3. The signing: a calm melody\n4. The exit: something joyful for your first walk as a married couple\n\n#weddingceremony #ceremonymusic #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-11-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-11T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-11_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-11_story_01.mp4",
+   "music": "Sunlight — SoSimpleAudio"
+  },
+  {
+   "id": "AMAZE-2027-01-11-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-11T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-11_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-11_story_01.mp4",
+   "music": "Infinity Love — LumineWave"
+  },
+  {
+   "id": "NDT-2027-01-12-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-12T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-12_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-12_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-12_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-12_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-12_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-12_post_06.jpg"
+   ],
+   "caption": "DJ set και από πάνω ένα σαξόφωνο ή ένα βιολί: από τους πιο εντυπωσιακούς συνδυασμούς για εταιρικό πάρτι. 🎷🎻\n\nΤι χρειάζεται τεχνικά για να «δέσει»:\n1. Ασύρματο σύστημα για το όργανο\n2. Monitor για τον μουσικό\n3. Σωστή ισορροπία ανάμεσα στο όργανο και στο track\n4. Συνεννόηση DJ και μουσικού από πριν\n\nΣτείλε μας DM για το επόμενο πάρτι σου.\n\n#saxophone #djlive #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-12-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-12T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-12_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-12_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-12_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-12_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-12_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-12_post_06.jpg"
+   ],
+   "caption": "Ο DJ σας δεν παίζει μόνο μουσική. Είναι και ο παρουσιαστής της βραδιάς. 🎤\n\n1. Η είσοδός σας: όλοι όρθιοι, όλοι στην πόρτα\n2. Ομιλίες και ευχές: με το μικρόφωνο έτοιμο\n3. Τούρτα, ανθοδέσμη, παιχνίδια: κανείς δεν χάνει τίποτα\n4. Και στα αγγλικά, όταν έχετε καλεσμένους από το εξωτερικό\n\nΕπίσημες ή χαλαρές ανακοινώσεις; Πείτε μας στα σχόλια!\n\n—\n\nYour DJ doesn’t just play music. They’re also your MC for the night. 🎤\n\n1. Your entrance: everyone on their feet, facing the door\n2. Speeches and toasts: mic ready in hand\n3. Cake, bouquet, games: nobody misses a thing\n4. In English too, when you have international guests\n\nFormal or relaxed announcements? Tell us in the comments!\n\n#weddingmc #weddingdjgreece #amazedjs #weddingdj #destinationweddinggreece",
+   "people": [
+    {
+     "name": "Πέτρος",
+     "slide": 0,
+     "x": 0.58,
+     "y": 0.42
+    }
+   ]
+  },
+  {
+   "id": "NDT-2027-01-12-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-12T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-12_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-12_story_01.mp4",
+   "music": "Jupiter — SoSimpleAudio"
+  },
+  {
+   "id": "AMAZE-2027-01-12-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-12T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-12_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-12_story_01.mp4",
+   "music": "Funky Music Instrumental — Sub_Clair"
+  },
+  {
+   "id": "AMAZE-2027-01-13-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-13T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-13_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-13_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-13_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-13_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-13_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-13_post_06.jpg"
+   ],
+   "caption": "Η τούρτα κρατάει λίγα λεπτά. Οι φωτογραφίες της, για πάντα. 🎂\n\n1. Ένα τραγούδι για την κοπή, όπως για τον πρώτο χορό\n2. Φως στο τραπέζι της τούρτας\n3. Μία ανακοίνωση και όλοι στη θέση τους\n4. Αμέσως μετά, ένα δυνατό κομμάτι και πίστα\n\nΈχετε διαλέξει τραγούδι για την τούρτα; 👇\n\n—\n\nThe cake takes a few minutes. Its photos last forever. 🎂\n\n1. A song for the cutting, like for your first dance\n2. Light on the cake table\n3. One announcement and everyone’s in place\n4. Right after, an upbeat track and back to the dance floor\n\nPicked your cake song yet? 👇\n\n#weddingcake #cakecutting #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "AMAZE-2027-01-13-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-13T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-13_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-13_story_01.mp4",
+   "music": "Romantic — andriig"
+  },
+  {
+   "id": "NDT-2027-01-13-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-13T22:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-13_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-13_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-13_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-13_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-13_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-13_post_06.jpg"
+   ],
+   "caption": "Αν δεις τον τεχνικό μας να περπατάει με ένα tablet στο χέρι, δεν κοιτάει το κινητό του. Δουλεύει. 📲🎚️\n\n1. Ακούει ό,τι ακούει το κοινό, και στις πίσω σειρές\n2. Ρυθμίζει τα μικρόφωνα από τη θέση του ομιλητή\n3. Σε μικρούς χώρους, η κονσόλα δεν πιάνει χώρο\n4. Αν πέσει το δίκτυο, η κονσόλα δουλεύει κανονικά\n\nΟ ήχος ρυθμίζεται από εκεί που κάθεται το κοινό, όχι από εκεί που κάθεται ο τεχνικός.\n\n#τεχνικόςήχου #livesound #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "NDT-2027-01-13-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-13T22:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-13_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-13_story_01.mp4",
+   "music": "Luxury Life — Kulakovka"
+  },
+  {
+   "id": "NDT-2027-01-14-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-14T20:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-14_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-14_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-14_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-14_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-14_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-14_post_06.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-14_post_07.jpg"
+   ],
+   "caption": "Πόσους τεχνικούς χρειάζεται ένα event; Εξαρτάται από το τι θα γίνει. 🎛️\n\n1. Ήχος: ένας στην κονσόλα σε κάθε event με ομιλίες ή live\n2. Φως: δικός του άνθρωπος όταν το φως αλλάζει με το πρόγραμμα\n3. Εικόνα: όταν υπάρχουν παρουσιάσεις, βίντεο ή livestream\n4. Στήσιμο: επιπλέον χέρια στα μεγάλα στησίματα\n5. DJ: η μουσική είναι δική του δουλειά\n\nΛιγότεροι από όσους χρειάζονται σημαίνει άγχος. Περισσότεροι σημαίνει περιττό κόστος. Σου λέμε τι αρκεί.\n\n#τεχνικήκάλυψη #eventcrew #NDT #eventproduction #θεσσαλονίκη",
+   "people": [
+    {
+     "name": "Ιγνάτης",
+     "slide": 0,
+     "x": 0.2,
+     "y": 0.52
+    },
+    {
+     "name": "Νίκος",
+     "slide": 0,
+     "x": 0.42,
+     "y": 0.3
+    },
+    {
+     "name": "Πέτρος",
+     "slide": 0,
+     "x": 0.85,
+     "y": 0.68
+    }
+   ]
+  },
+  {
+   "id": "NDT-2027-01-14-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-14T20:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-14_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-14_story_01.mp4",
+   "music": "Luxury Life 2 — Kulakovka"
+  },
+  {
+   "id": "AMAZE-2027-01-14-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-14T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-14_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-14_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-14_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-14_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-14_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-14_post_06.jpg"
+   ],
+   "caption": "Θάλασσα, πόλη ή βουνό στο βάθος; Τότε η θέση του DJ μετράει διπλά. 🌅🎧\n\n1. Το DJ booth στο πλάι, όχι μπροστά από τη θέα\n2. Ηχεία στραμμένα στους καλεσμένους\n3. Τα φώτα της πίστας ανάβουν όταν φύγει ο ήλιος\n4. Σε ταράτσες και λόφους, όλα δεμένα για τον αέρα\n\n—\n\nSea, city or mountains in the background? Then where the DJ stands matters twice as much. 🌅🎧\n\n1. The DJ booth to the side, never in front of the view\n2. Speakers facing your guests\n3. Dance floor lights come on after sunset\n4. On rooftops and hilltops, everything secured against the wind\n\n#weddingview #weddingvenue #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "AMAZE-2027-01-14-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-14T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-14_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-14_story_01.mp4",
+   "music": "Disco Instrumental — Sub_Clair"
   },
   {
    "id": "AMAZE-2027-01-15-post",
@@ -2382,6 +3084,820 @@
    "source": "smm",
    "cover": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-15_reel_cover.jpg",
    "trial": false
+  },
+  {
+   "id": "NDT-2027-01-15-post",
+   "account": "NDT",
+   "type": "REEL",
+   "publish_at": "2027-01-15T15:00:00+02:00",
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-15_reel.mp4",
+   "caption": "Πριν μπει ο πρώτος καλεσμένος σε ένα εταιρικό event, έχουν γίνει όλα αυτά. 🎛️\n\nΚαλωδιώσεις, μικρόφωνα, κονσόλα, προγραμματισμός φωτισμού, δοκιμές. Ώστε την ώρα της παρουσίασης να ακούγεται μόνο ο ομιλητής.\n\nΕτοιμάζεις συνέδριο, ημερίδα ή παρουσίαση; Στείλε μας DM.\n\n#εταιρικάevents #behindthescenes #NDT #eventproduction #θεσσαλονίκη",
+   "trial": false,
+   "title": "Πριν μπει ο πρώτος καλεσμένος",
+   "yt_title": "Εταιρικό event: τι γίνεται πριν μπει ο πρώτος καλεσμένος | Behind the scenes #Shorts",
+   "yt_description": "Πριν ξεκινήσει ένα εταιρικό event, συνέδριο ή ημερίδα: ασύρματα μικρόφωνα, καλωδιώσεις, κονσόλα, ενισχυτές, προγραμματισμός φωτισμού και δοκιμές. Ώστε την ώρα της παρουσίασης να ακούγεται μόνο ο ομιλητής. Τεχνική κάλυψη εταιρικών events από την NDT Event Production.\nΕτοιμάζεις event στη Θεσσαλονίκη; Στείλε μας μήνυμα στο Instagram @newdjsteam.\n\n#εταιρικάevents #behindthescenes #eventproduction",
+   "tiktok_caption": "Πριν μπει ο πρώτος καλεσμένος σε ένα εταιρικό event 🎛️ Μικρόφωνα, κονσόλα, φως, δοκιμές. #behindthescenes #corporateevents #eventproduction #NDT",
+   "yt_tags": "NDT Event Production, New DJs Team, εταιρικά events, εταιρικό event, corporate events, συνέδριο, ημερίδα, παρουσίαση, ήχος συνεδρίου, ασύρματα μικρόφωνα, κονσόλα ήχου, ενισχυτές, φωτισμός σκηνής, προγραμματισμός φωτισμού, behind the scenes, τεχνική κάλυψη, event production, Θεσσαλονίκη, Thessaloniki, ενοικίαση ήχου, sound check, εταιρικές εκδηλώσεις, conference audio, events Θεσσαλονίκη",
+   "cover": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-15_reel_cover.jpg"
+  },
+  {
+   "id": "AMAZE-2027-01-15-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-15T18:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-15_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-15_story_01.mp4",
+   "music": "Disco Music — AtlasAudio"
+  },
+  {
+   "id": "NDT-2027-01-15-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-15T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-15_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-15_story_01.mp4",
+   "music": "House Music — AtlasAudio"
+  },
+  {
+   "id": "NDT-2027-01-16-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-16T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-16_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-16_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-16_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-16_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-16_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-16_post_06.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-16_post_07.jpg"
+   ],
+   "caption": "Αγώνας, ταινία ή παρουσίαση σε μεγάλη οθόνη, στην πλατεία ή στην αυλή. 🎬⚽\n\nΤι χρειάζεται:\n1. Οθόνη ή projector, ανάλογα με το φως και την απόσταση\n2. Σωστή ώρα: το projector θέλει σκοτάδι\n3. Ηχεία για όλο τον χώρο, όχι μόνο μπροστά\n4. Σταθερές βάσεις για τον αέρα\n5. Ρεύμα ελεγμένο από πριν\n\nΤις LED οθόνες και τα projectors τα αναλαμβάνουμε μέσω συνεργάτη μας, μαζί με όλο τον ήχο.\n\n#υπαίθριαπροβολή #projector #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-16-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-16T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-16_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-16_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-16_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-16_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-16_post_05.jpg"
+   ],
+   "caption": "Ένα κουτί με γυαλιά-καρδιές και η πίστα αλλάζει διάθεση. 😎💗\n\nΜοιράζονται στην αρχή του πάρτι και ξαφνικά όλοι χορεύουν. Ακόμα και όσοι «δεν χορεύουν».\n\nΕσείς τι θα μοιράζατε; Γυαλιά, καπέλα ή glow sticks; 👇\n\n—\n\nOne box of heart-shaped glasses and the dance floor changes mood. 😎💗\n\nHanded out as the party starts and suddenly everyone is dancing. Even those who “don’t dance”.\n\nWhat would you hand out? Glasses, hats or glow sticks? 👇\n\n#partyprops #weddingparty #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-16-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-16T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-16_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-16_story_01.mp4",
+   "music": "Technology Synthpop — MiroMaxMusic"
+  },
+  {
+   "id": "AMAZE-2027-01-16-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-16T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-16_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-16_story_01.mp4",
+   "music": "Club Music — AtlasAudio"
+  },
+  {
+   "id": "NDT-2027-01-17-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-17T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-17_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-17_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-17_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-17_post_04.jpg"
+   ],
+   "caption": "Gear spotlight: τα φώτα που «χορεύουν» με τη μουσική. 💡🎶\n\nΟι κινητές κεφαλές αλλάζουν θέση, χρώμα και σχήμα δέσμης. Τα LED panels γίνονται σχήματα πάνω από τον DJ. Και όλα προγραμματίζονται να ακολουθούν τον ρυθμό.\n\nΠοιο χρώμα θα διάλεγες για το δικό σου πάρτι; 👇\n\n#movingheads #φωτισμός #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-17-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-17T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-17_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-17_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-17_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-17_post_04.jpg"
+   ],
+   "caption": "Γνωρίστε την ομάδα πίσω από την πίστα σας. 🤍🎧\n\nDJs, ήχος και φωτισμός: άνθρωποι που συντονίζονται πριν ανοίξει η πίστα και χαμογελούν ως το τελευταίο τραγούδι.\n\nΚαλή Κυριακή από όλους μας!\n\n—\n\nMeet the team behind your dance floor. 🤍🎧\n\nDJs, sound and lighting: people who get in sync before the party starts and keep smiling until the last song.\n\nHappy Sunday from all of us!\n\n#meettheteam #weddingdjs #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-17-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-17T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-17_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-17_story_01.mp4",
+   "music": "Fashion Electro — Sub_Clair"
+  },
+  {
+   "id": "AMAZE-2027-01-17-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-17T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-17_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-17_story_01.mp4",
+   "music": "Party Pop — Kulakovka"
+  },
+  {
+   "id": "NDT-2027-01-18-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-18T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-18_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-18_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-18_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-18_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-18_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-18_post_06.jpg"
+   ],
+   "caption": "Γιορτές, απονομές, εκδηλώσεις συλλόγων σε κλειστά γήπεδα. Ο μεγαλύτερος αντίπαλος; Η ηχώ. 🏀🔊\n\nΠώς τη «νικάμε»:\n1. Περισσότερα ηχεία, πιο κοντά στο κοινό, σε χαμηλότερη ένταση\n2. Ηχεία στραμμένα στον κόσμο, όχι στους τοίχους\n3. Ρύθμιση πρώτα για τη φωνή, μετά για τη μουσική\n\nΈχεις εκδήλωση σε γήπεδο; Στείλε μας τον χώρο.\n\n#κλειστόγήπεδο #ακουστική #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-18-post",
+   "account": "AMAZE",
+   "type": "IMAGE",
+   "publish_at": "2027-01-18T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-18_post_01.jpg"
+   ],
+   "caption": "Παντρεύεστε το 2027 ή το 2028; 💍\n\nΑς μιλήσουμε για τη μουσική, τον ήχο και το φως της μέρας σας: από την τελετή ως το τελευταίο τραγούδι. Από κοντά ή με βιντεοκλήση, αν ζείτε στο εξωτερικό.\n\nΣτείλτε μας μήνυμα με ημερομηνία (ή εποχή) και χώρο.\n\n—\n\nGetting married in 2027 or 2028? 💍\n\nLet’s talk about the music, sound and lighting of your day: from the ceremony to the very last song. In person or by video call if you live abroad.\n\nSend us a message with your date (or season) and venue.\n\n#wedding2027 #wedding2028 #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-18-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-18T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-18_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-18_story_01.mp4",
+   "music": "Upbeat Corporate Optimistic Strategy — alexrockbeat"
+  },
+  {
+   "id": "AMAZE-2027-01-18-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-18T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-18_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-18_story_01.mp4",
+   "music": "Piano and Strings — zec53"
+  },
+  {
+   "id": "NDT-2027-01-19-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-19T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-19_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-19_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-19_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-19_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-19_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-19_post_06.jpg"
+   ],
+   "caption": "Κλείσατε τραγουδιστή ή μπάντα για το event; Το πρώτο που θα σας ζητήσουμε είναι το rider. 📄🎸\n\nΤι είναι; Η τεχνική λίστα του καλλιτέχνη:\n1. Όργανα και μικρόφωνα\n2. Monitors και θέσεις στη σκηνή\n3. Ρεύμα και χώρος\n\nΜε το rider στο χέρι δεν υπάρχουν εκπλήξεις την ώρα του soundcheck και η προσφορά βγαίνει ακριβής.\n\nΣτείλε μας το rider του καλλιτέχνη σου.\n\n#rider #liveband #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-19-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-19T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-19_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-19_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-19_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-19_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-19_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-19_post_06.jpg"
+   ],
+   "caption": "Τρεις προσφορές για τον χώρο, τρεις για τον φωτογράφο, τρεις για τον DJ. Πώς διαλέγετε; 🤔\n\n1. Η φθηνότερη δεν είναι πάντα η καλύτερη: δείτε τι περιλαμβάνει\n2. Τα αστέρια Google μετράνε μαζί με το πλήθος των κριτικών\n3. Η δική σας εντύπωση από τη συνάντηση μετράει κι αυτή\n\nΟ δωρεάν οδηγός μας τα συγκρίνει για εσάς και σας δίνει «Πρόταση». Κι αν ψάχνετε DJ, μία από τις τρεις προσφορές μπορεί να είναι η δική μας 😉\n\n🎁 Δωρεάν οδηγός κοστολόγησης γάμου: συμπληρώστε τη σύντομη φόρμα και τον παίρνετε στο email σας. 🔗 Link στο bio · amazedjs.gr/odigos-gamou\n\n—\n\nThree quotes for the venue, three for the photographer, three for the DJ. How do you choose? 🤔\n\n1. The cheapest isn’t always the best: check what’s included\n2. Google stars count together with the number of reviews\n3. Your own impression from the meeting counts too\n\nOur free guide compares them for you and gives you a “Suggestion”. And if you’re looking for a DJ, one of your three quotes could be ours 😉\n\n🎁 Free wedding budget guide: fill in the short form and get it by email. 🔗 Link in bio · amazedjs.gr/en/wedding-guide\n\n#κοστολόγησηγάμου #weddingbudget #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-19-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-19T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-19_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-19_story_01.mp4",
+   "music": "Music Promotion — MiroMaxMusic"
+  },
+  {
+   "id": "AMAZE-2027-01-19-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-19T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-19_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-19_story_01.mp4",
+   "music": "Summertime — Kulakovka"
+  },
+  {
+   "id": "AMAZE-2027-01-20-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-20T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-20_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-20_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-20_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-20_post_04.jpg"
+   ],
+   "caption": "Πόσες ώρες μουσικής χρειάζεστε; Μετρήστε τις στιγμές της μέρας σας. ⏰🎶\n\n1. Τελετή, αν γίνεται στον ίδιο χώρο\n2. Κοκτέιλ και υποδοχή\n3. Δείπνο, με χαμηλή μουσική\n4. Πάρτι, η καρδιά της βραδιάς\n5. After, αν η πίστα δεν θέλει να σταματήσει\n\nΡωτήστε και τον χώρο ως τι ώρα επιτρέπεται μουσική. Στείλτε μας το πρόγραμμά σας και σας προτείνουμε τι ταιριάζει.\n\n—\n\nHow many hours of music do you need? Count the moments of your day. ⏰🎶\n\n1. Ceremony, if it’s at the same venue\n2. Cocktail hour and welcome\n3. Dinner, with soft music\n4. The party, the heart of the night\n5. After-party, if the dance floor won’t stop\n\nAsk your venue until what time music is allowed. Send us your timeline and we’ll suggest what fits.\n\n#weddingtimeline #weddingplanning #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "AMAZE-2027-01-20-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-20T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-20_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-20_story_01.mp4",
+   "music": "Party Music — AtlasAudio"
+  },
+  {
+   "id": "NDT-2027-01-20-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-20T22:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-20_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-20_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-20_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-20_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-20_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-20_post_06.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-20_post_07.jpg"
+   ],
+   "caption": "Δύο προσφορές για το ίδιο event και η μία είναι αισθητά φθηνότερη. Τι κρύβεται πίσω από τη διαφορά; 🤔\n\n1. Ο εξοπλισμός: δεν είναι όλα τα ηχεία ίδια\n2. Οι ώρες του τεχνικού: μόνο στήσιμο ή όλη τη βραδιά;\n3. Το εφεδρικό που έρχεται μαζί\n4. Μεταφορά, στήσιμο και μάζεμα\n5. Τι γίνεται αν αλλάξει κάτι την τελευταία στιγμή\n\nΣύγκρινε τι περιλαμβάνει κάθε προσφορά, όχι μόνο το τελικό ποσό.\n\n#προσφορά #τεχνικήκάλυψη #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "NDT-2027-01-20-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-20T22:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-20_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-20_story_01.mp4",
+   "music": "Corporate Music — HitsLab"
+  },
+  {
+   "id": "NDT-2027-01-21-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-21T20:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-21_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-21_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-21_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-21_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-21_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-21_post_06.jpg"
+   ],
+   "caption": "Παρουσίαση προϊόντος μέσα στην αποθήκη. Εκδήλωση για το προσωπικό στο εργοστάσιο. Γίνεται και γίνεται ωραία, αρκεί να στηθεί σωστά. 🏭🎤\n\n1. Ακουστική: περισσότερα ηχεία πιο κοντά στον κόσμο\n2. Ρεύμα εκεί που χρειάζεται, ελεγμένο από πριν\n3. Φως στους τοίχους και ο χώρος γίνεται σκηνικό\n4. LED οθόνη ή projector, ανάλογα με το φως της μέρας\n\nΣτείλε μας φωτογραφίες του χώρου σου.\n\n#παρουσίασηπροϊόντος #industrialvenue #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "NDT-2027-01-21-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-21T20:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-21_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-21_story_01.mp4",
+   "music": "Ambient House — Kulakovka"
+  },
+  {
+   "id": "AMAZE-2027-01-21-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-21T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-21_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-21_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-21_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-21_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-21_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-21_post_06.jpg"
+   ],
+   "caption": "Πάρτι στην άμμο, κάτω από τα αστέρια. Τι χρειάζεται για να πετύχει; 🌊✨\n\n1. Πάτωμα ή εξέδρα για την πίστα\n2. Μια οροφή από φωτάκια που «κλείνει» τον χώρο\n3. Ρεύμα και εξοπλισμός προστατευμένα από άμμο και υγρασία\n4. Ηχεία στραμμένα στους καλεσμένους, όχι στη θάλασσα\n\n—\n\nA party on the sand, under the stars. What does it take? 🌊✨\n\n1. A floor or platform for dancing\n2. A canopy of fairy lights to frame the space\n3. Power and gear protected from sand and humidity\n4. Speakers facing your guests, not the sea\n\n#beachwedding #beachparty #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "AMAZE-2027-01-21-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-21T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-21_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-21_story_01.mp4",
+   "music": "Summer Instrumental — Sub_Clair"
+  },
+  {
+   "id": "NDT-2027-01-22-post",
+   "account": "NDT",
+   "type": "REEL",
+   "publish_at": "2027-01-22T15:00:00+02:00",
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-22_reel.mp4",
+   "caption": "Μπάντα στη σκηνή, φως που ακολουθεί κάθε κομμάτι και ένας τεχνικός που ακούει τα πάντα. 🎸💡\n\nΓια να ακουστεί σωστά ένα live χρειάζονται καλό soundcheck, monitors για τους μουσικούς και φως που αλλάζει μαζί με τη μουσική.\n\nΈχεις live στο επόμενο event; Στείλε μας τη σύνθεση της μπάντας.\n\n#liveband #livemusic #NDT #eventproduction #θεσσαλονίκη",
+   "trial": false,
+   "title": "Από το soundcheck στη σκηνή",
+   "yt_title": "Live μουσική σε event: από το soundcheck στη σκηνή | NDT #Shorts",
+   "yt_description": "Μπάντα στη σκηνή, φως που αλλάζει με κάθε κομμάτι και ένας τεχνικός που ακούει τα πάντα. Για να ακουστεί σωστά ένα live χρειάζονται καλό soundcheck, monitors για τους μουσικούς και φωτισμός που ακολουθεί τη μουσική. Ήχος και φως για live από την NDT Event Production.\nΈχεις live στο επόμενο event; Στείλε μας μήνυμα στο Instagram @newdjsteam.\n\n#liveband #livemusic #eventproduction",
+   "tiktok_caption": "Από το soundcheck στη σκηνή 🎸💡 Ήχος και φως για live μουσική. #liveband #livemusic #soundcheck #eventproduction #NDT",
+   "yt_tags": "NDT Event Production, New DJs Team, live μουσική, live band, μπάντα, soundcheck, ηχολήπτης, κονσόλα ήχου, monitors, φωτισμός σκηνής, stage lighting, live sound, ήχος για live, συναυλία, live event, event production, τεχνική κάλυψη, Θεσσαλονίκη, Thessaloniki, ενοικίαση ήχου, ενοικίαση φωτισμού, live music Greece, events Θεσσαλονίκη",
+   "cover": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-22_reel_cover.jpg"
+  },
+  {
+   "id": "AMAZE-2027-01-22-post",
+   "account": "AMAZE",
+   "type": "REEL",
+   "publish_at": "2027-01-22T15:00:00+02:00",
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-22_reel.mp4",
+   "caption": "Μια καλοκαιρινή βραδιά γάμου δίπλα στην πισίνα. 🤍🎻\n\nΒιολί κάτω από τα φώτα, η είσοδος του ζευγαριού, η τούρτα, το παιχνίδι με τα παπούτσια και μια πίστα με μαντήλια στον αέρα.\n\nΠαντρεύεστε φέτος; Στείλτε μας μήνυμα.\n\n—\n\nA summer wedding night by the pool. 🤍🎻\n\nA violin under the lights, the couple’s entrance, the cake, the shoe game and a dance floor full of waving napkins.\n\nGetting married this year? Send us a message.\n\n#poolwedding #weddingnight #amazedjs #weddingdj #destinationweddinggreece",
+   "trial": false,
+   "title": "Γάμος δίπλα στην πισίνα",
+   "yt_title": "Γάμος δίπλα στην πισίνα: βιολί, τούρτα & πίστα | Pool wedding in Greece #Shorts",
+   "yt_description": "Μια καλοκαιρινή βραδιά γάμου δίπλα στην πισίνα: βιολί κάτω από τα φώτα, η είσοδος του ζευγαριού, η τούρτα, το παιχνίδι με τα παπούτσια και μια πίστα με μαντήλια στον αέρα. Μουσική και DJ για γάμους από την Amaze DJs.\nΠαντρεύεστε φέτος; Στείλτε μας μήνυμα στο Instagram @amaze.djs.\n\n—\n\nA summer wedding night by the pool: a violin under the lights, the couple’s entrance, the cake, the shoe game and a dance floor full of waving napkins. Getting married in Greece? Message us on Instagram @amaze.djs.\n\n#poolwedding #weddingdj #destinationweddinggreece",
+   "tiktok_caption": "Γάμος δίπλα στην πισίνα 🤍🎻 Βιολί, τούρτα, παπούτσια και μαντήλια στον αέρα. A wedding by the pool! #poolwedding #γάμος #weddingdj #amazedjs #destinationweddinggreece",
+   "yt_tags": "Amaze DJs, wedding DJ, DJ γάμου, γάμος, pool wedding, γάμος δίπλα στην πισίνα, wedding violin, βιολί γάμου, live βιολί, shoe game, παιχνίδι με τα παπούτσια, τούρτα γάμου, wedding cake, είσοδος ζευγαριού, wedding entrance, πίστα, μαντήλια, Greek wedding, destination wedding Greece, wedding DJ Greece, wedding DJ Thessaloniki, γάμος Θεσσαλονίκη, wedding party, καλοκαιρινός γάμος, summer wedding",
+   "cover": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-22_reel_cover.jpg"
+  },
+  {
+   "id": "AMAZE-2027-01-22-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-22T18:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-22_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-22_story_01.mp4",
+   "music": "Beautiful Uplifting — Twisterium"
+  },
+  {
+   "id": "NDT-2027-01-22-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-22T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-22_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-22_story_01.mp4",
+   "music": "Summer Party — Kulakovka"
+  },
+  {
+   "id": "NDT-2027-01-23-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-23T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-23_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-23_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-23_post_03.jpg"
+   ],
+   "caption": "Πριν το showtime υπάρχει το φορτηγό. Και μετά το showtime, πάλι το φορτηγό. 🚐😄\n\nΏρες στον δρόμο, στησίματα από το πρωί και επιστροφές αργά τη νύχτα. Αυτή είναι η ομάδα που φροντίζει να ακούγονται και να φαίνονται όλα σωστά.\n\nΚαλό Σαββατοκύριακο από όλο το crew της NDT!\n\n#crewlife #roadcrew #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-23-post",
+   "account": "AMAZE",
+   "type": "IMAGE",
+   "publish_at": "2027-01-23T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-23_post_01.jpg"
+   ],
+   "caption": "«Ο Πέτρος και η ομάδα του απογείωσαν τον γάμο μας με τη μουσική, τα φώτα, την πίστα, τα πυροτεχνήματα!! Ατελείωτος χορός μέχρι το πρωί!!»\n— Loukas, Google review ⭐⭐⭐⭐⭐\n\nΕυχαριστούμε, Loukas! Μουσική, φως και πίστα από μία ομάδα: έτσι κρατάει το πάρτι ως το πρωί.\n\n—\n\n“Petros and his team made our wedding soar with the music, the lights, the dance floor, the fireworks!! Endless dancing until morning!!”\n— Loukas, Google review\n\nThank you, Loukas! Music, lights and dance floor from one team: that’s how the party lasts until morning.\n\n#weddingreview #happycouple #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-23-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-23T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-23_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-23_story_01.mp4",
+   "music": "Aesthetic Instrumental — Sub_Clair"
+  },
+  {
+   "id": "AMAZE-2027-01-23-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-23T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-23_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-23_story_01.mp4",
+   "music": "Copper Nights — Pink_Sound"
+  },
+  {
+   "id": "NDT-2027-01-24-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-24T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-24_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-24_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-24_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-24_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-24_post_05.jpg"
+   ],
+   "caption": "Κυριακάτικο παιχνίδι: μάντεψε τι είναι! 🔍\n\nΣύρε για τις απαντήσεις 👉 και γράψε μας στα σχόλια πόσα βρήκες.\n\nΘες κι άλλα; Πες μας τι να σου δείξουμε από κοντά την επόμενη φορά.\n\n#μάντεψε #eventgear #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-24-post",
+   "account": "AMAZE",
+   "type": "IMAGE",
+   "publish_at": "2027-01-24T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-24_post_01.jpg"
+   ],
+   "caption": "Χέρια ψηλά, καρδιά γεμάτη. 🙌🤍\n\nΑυτή η στιγμή που η μουσική ανεβαίνει και όλη η βραδιά χωράει σε ένα καρέ.\n\nΚαλή Κυριακή!\n\n—\n\nHands up, hearts full. 🙌🤍\n\nThat moment when the music lifts and the whole night fits in one frame.\n\nHappy Sunday!\n\n#weddingvibes #justmarried #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-24-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-24T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-24_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-24_story_01.mp4",
+   "music": "Club — MiroMaxMusic"
+  },
+  {
+   "id": "AMAZE-2027-01-24-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-24T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-24_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-24_story_01.mp4",
+   "music": "Infinity Love — LumineWave"
+  },
+  {
+   "id": "NDT-2027-01-25-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-25T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-25_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-25_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-25_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-25_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-25_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-25_post_06.jpg"
+   ],
+   "caption": "Δεν ταιριάζει το ίδιο μικρόφωνο σε όλους. 🎙️\n\n1. Χειρός: παρουσιαστές, ευχές, ερωτήσεις κοινού\n2. Πέτου: ελεύθερα χέρια, διακριτικό\n3. Headset: για όσους κινούνται πολύ στη σκηνή\n4. Πάνελ: ένα μικρόφωνο για κάθε ομιλητή\n\nΣτείλε μας τη λίστα των ομιλητών και διαλέγουμε μαζί.\n\n#μικρόφωνα #ομιλίες #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-25-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-25T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-25_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-25_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-25_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-25_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-25_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-25_post_06.jpg"
+   ],
+   "caption": "Ο πρώτος χορός είναι η αρχή. Υπάρχουν κι άλλοι χοροί που μένουν αξέχαστοι. 💃\n\n1. Ο χορός της νύφης με τον πατέρα της\n2. Ο χορός του γαμπρού με τη μητέρα του\n3. Ο χορός όλων των ζευγαριών, ως το πιο «παλιό» ζευγάρι της βραδιάς\n4. Ένα τραγούδι για την παρέα σας\n\nΠοιον θα κρατούσατε για τον δικό σας γάμο; 👇\n\n—\n\nThe first dance is just the beginning. Other dances become unforgettable too. 💃\n\n1. The bride’s dance with her father\n2. The groom’s dance with his mother\n3. The anniversary dance, until the longest-married couple remains\n4. A song for your crew\n\nWhich one would you keep for your wedding? 👇\n\n#specialdances #firstdance #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-25-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-25T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-25_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-25_story_01.mp4",
+   "music": "Luxury Instrumental — Sub_Clair"
+  },
+  {
+   "id": "AMAZE-2027-01-25-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-25T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-25_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-25_story_01.mp4",
+   "music": "Romantic — andriig"
+  },
+  {
+   "id": "NDT-2027-01-26-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-26T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-26_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-26_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-26_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-26_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-26_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-26_post_06.jpg"
+   ],
+   "caption": "Το πιο απλό εργαλείο ενός πετυχημένου event δεν είναι τεχνικό. Είναι ένα χαρτί. 📋\n\nΤο run of show γράφει:\n1. Τι γίνεται, τι ώρα, πόσο κρατάει\n2. Ποιος μιλάει και με ποιο μικρόφωνο\n3. Τι κάνουν μουσική, φως και εικόνα σε κάθε στιγμή\n4. Και το έχουν όλοι: παρουσιαστής, τεχνικός, DJ, catering\n\nΣτείλε μας τι ετοιμάζεις και το βάζουμε μαζί σε σειρά.\n\n#runofshow #οργάνωσηεκδηλώσεων #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-26-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-26T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-26_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-26_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-26_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-26_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-26_post_05.jpg"
+   ],
+   "caption": "Ό,τι κι αν υπολογίσετε, κάτι θα προκύψει. Γι’ αυτό υπάρχει το ποσό για τα απρόβλεπτα. 🧾✨\n\nΠόσο; 5–10% του προϋπολογισμού σας.\nΓια τι;\n1. Καλεσμένους της τελευταίας στιγμής\n2. Μία ώρα ακόμα πάρτι\n3. Μετακινήσεις και διαμονή που άλλαξαν\n4. Μικρά έξοδα της ημέρας\n\n🎁 Δωρεάν οδηγός κοστολόγησης γάμου: συμπληρώστε τη σύντομη φόρμα και τον παίρνετε στο email σας. 🔗 Link στο bio · amazedjs.gr/odigos-gamou\n\n—\n\nWhatever you plan for, something will come up. That’s what the contingency is for. 🧾✨\n\nHow much? 5–10% of your budget.\nFor what?\n1. Last-minute guests\n2. One more hour of party\n3. Changed transport or accommodation\n4. Small costs on the day\n\n🎁 Free wedding budget guide: fill in the short form and get it by email. 🔗 Link in bio · amazedjs.gr/en/wedding-guide\n\n#κοστολόγησηγάμου #weddingbudget #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-26-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-26T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-26_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-26_story_01.mp4",
+   "music": "Fashion Instrumental — Sub_Clair"
+  },
+  {
+   "id": "AMAZE-2027-01-26-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-26T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-26_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-26_story_01.mp4",
+   "music": "Piano and Strings — zec53"
+  },
+  {
+   "id": "AMAZE-2027-01-27-post",
+   "account": "AMAZE",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-27T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-27_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-27_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-27_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-27_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-27_post_05.jpg"
+   ],
+   "caption": "Η ανθοδέσμη στον αέρα και όλα τα βλέμματα ψηλά. 💐\n\n1. Η ώρα: όταν η πίστα είναι γεμάτη\n2. Η ανακοίνωση: ο DJ καλεί όλες τις ελεύθερες και η μουσική «ανεβάζει» την αγωνία\n3. Ο φωτογράφος πίσω σας, για να πιάσει ρίψη και πρόσωπα\n\nΚάντε tag τη φίλη που περιμένει τη σειρά της! 👇\n\n—\n\nThe bouquet in the air and every eye looking up. 💐\n\n1. The timing: when the dance floor is full\n2. The call: the DJ invites everyone single and the music builds the suspense\n3. The photographer behind you, to catch the toss and the faces\n\nTag the friend who’s next in line! 👇\n\n#bouquettoss #weddingmoments #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "AMAZE-2027-01-27-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-27T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-27_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-27_story_01.mp4",
+   "music": "Upbeat Groove — Sub_Clair"
+  },
+  {
+   "id": "NDT-2027-01-27-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-27T22:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-27_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-27_post_02.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-27_post_03.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-27_post_04.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-27_post_05.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-27_post_06.jpg"
+   ],
+   "caption": "Ιανουάριος, αλλά τα καλοκαιρινά events σχεδιάζονται τώρα. ☀️🌊\n\nΤι να σκεφτείς για ένα event στην παραλία:\n1. Ρεύμα: πού είναι ο πίνακας και πόσο μακριά\n2. Αέρας και υγρασία: βάσεις με βάρη, εξοπλισμός προστατευμένος\n3. Ήχος που δεν «χάνεται» προς τη θάλασσα\n4. Φως για όταν πέσει ο ήλιος\n\nΣτείλε μας χώρο και ημερομηνία.\n\n#beachevent #καλοκαίρι2027 #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "NDT-2027-01-27-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-27T22:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-27_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-27_story_01.mp4",
+   "music": "Sunlight — SoSimpleAudio"
+  },
+  {
+   "id": "NDT-2027-01-28-post",
+   "account": "NDT",
+   "type": "IMAGE",
+   "publish_at": "2027-01-28T20:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-28_post_01.jpg"
+   ],
+   "caption": "Σχεδιάζεις event για την άνοιξη; 🌿🎤\n\nΣυνέδριο, παρουσίαση, εγκαίνια, γιορτή ή υπαίθρια βραδιά: αναλαμβάνουμε ήχο, φως, εικόνα και τεχνικό στον χώρο, από το στήσιμο ως το τέλος.\n\nΣτείλε μας DM με:\n📅 ημερομηνία\n📍 χώρο\n👥 αριθμό ατόμων\nκαι σου στέλνουμε πρόταση.\n\n#ανοιξιάτικαevents #τεχνικήκάλυψη #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "NDT-2027-01-28-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-28T20:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-28_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-28_story_01.mp4",
+   "music": "Jupiter — SoSimpleAudio"
+  },
+  {
+   "id": "AMAZE-2027-01-28-post",
+   "account": "AMAZE",
+   "type": "IMAGE",
+   "publish_at": "2027-01-28T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-28_post_01.jpg"
+   ],
+   "caption": "Όταν ο καπνός σκεπάζει την πίστα και τα φώτα αλλάζουν χρώμα, κανείς δεν κάθεται. 💨💜\n\nΠοιο χρώμα θα θέλατε για τη δική σας πίστα;\n\n—\n\nWhen the haze rolls over the dance floor and the lights change colour, nobody sits down. 💨💜\n\nWhich colour would you choose for your dance floor?\n\n#weddingparty #dancefloor #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "AMAZE-2027-01-28-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-28T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-28_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-28_story_01.mp4",
+   "music": "Funk Funky Music — Poradovskyi"
+  },
+  {
+   "id": "NDT-2027-01-29-post",
+   "account": "NDT",
+   "type": "REEL",
+   "publish_at": "2027-01-29T15:00:00+02:00",
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-29_reel.mp4",
+   "caption": "Όταν ανάβουν τα φώτα, το εταιρικό πάρτι αρχίζει πραγματικά. 🪩🎷\n\nDJ, live μουσικοί, φως που ακολουθεί τη μουσική και μια πίστα που γεμίζει. Λίγες στιγμές από βραδιές που στήσαμε.\n\nΠότε είναι το επόμενο πάρτι της εταιρείας σου; Στείλε μας DM.\n\n#εταιρικόπάρτι #partynight #NDT #eventproduction #θεσσαλονίκη",
+   "trial": false,
+   "title": "Όταν ανάβουν τα φώτα",
+   "yt_title": "Εταιρικό πάρτι: όταν ανάβουν τα φώτα | DJ, live μουσικοί & φωτισμός #Shorts",
+   "yt_description": "Όταν ανάβουν τα φώτα, το εταιρικό πάρτι αρχίζει πραγματικά. DJ, live μουσικοί πάνω στο DJ set, φωτισμός που ακολουθεί τη μουσική και μια πίστα που γεμίζει. Λίγες στιγμές από βραδιές που στήσαμε. Εταιρικά πάρτι με την NDT Event Production.\nΠότε είναι το επόμενο πάρτι της εταιρείας σου; Στείλε μας μήνυμα στο Instagram @newdjsteam.\n\n#εταιρικόπάρτι #partynight #eventproduction",
+   "tiktok_caption": "Όταν ανάβουν τα φώτα, το εταιρικό πάρτι αρχίζει 🪩🎷 DJ, live μουσικοί, φως. #partynight #corporateparty #eventproduction #NDT",
+   "yt_tags": "NDT Event Production, New DJs Team, εταιρικό πάρτι, corporate party, εταιρικά events, DJ, DJ set, live σαξόφωνο, live βιολί, live μουσικοί, φωτισμός πάρτι, party lighting, πίστα, event production, Θεσσαλονίκη, Thessaloniki, DJ Θεσσαλονίκη, company party, events Θεσσαλονίκη, ενοικίαση ήχου, ενοικίαση φωτισμού",
+   "cover": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-29_reel_cover.jpg"
+  },
+  {
+   "id": "AMAZE-2027-01-29-post",
+   "account": "AMAZE",
+   "type": "REEL",
+   "publish_at": "2027-01-29T15:00:00+02:00",
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-29_reel.mp4",
+   "caption": "Από το «ναι» μέχρι την τελευταία πίστα. 🤍✨\n\nΣτιγμές από γάμους μας: μια τελετή δίπλα στη θάλασσα με live μουσική, μια είσοδος κάτω από τον πολυέλαιο, ο πρώτος χορός ανάμεσα στις σπίθες και καλεσμένοι που δεν κάθονται ούτε λεπτό.\n\n—\n\nFrom “I do” to the very last dance. 🤍✨\n\nMoments from our weddings: a seaside ceremony with live music, an entrance beneath the chandelier, a first dance among the sparks and guests who never sit down.\n\n#weddingday #firstdance #amazedjs #weddingdj #destinationweddinggreece",
+   "trial": false,
+   "title": "Από το «ναι» ως την πίστα",
+   "yt_title": "Από το «ναι» ως την πίστα: στιγμές από γάμους | From “I do” to the dance floor #Shorts",
+   "yt_description": "Από το «ναι» μέχρι την τελευταία πίστα: μια τελετή δίπλα στη θάλασσα με live μουσική, μια είσοδος κάτω από τον πολυέλαιο, ο πρώτος χορός ανάμεσα στις σπίθες και καλεσμένοι που δεν κάθονται ούτε λεπτό. Στιγμές από γάμους της Amaze DJs.\nΠαντρεύεστε φέτος; Στείλτε μας μήνυμα στο Instagram @amaze.djs.\n\n—\n\nFrom “I do” to the very last dance: a seaside ceremony with live music, an entrance beneath the chandelier, a first dance among the sparks and guests who never sit down. Getting married in Greece? Message us on Instagram @amaze.djs.\n\n#firstdance #weddingdj #destinationweddinggreece",
+   "tiktok_caption": "Από το «ναι» ως την πίστα 🤍✨ Τελετή στη θάλασσα, πρώτος χορός στις σπίθες, γεμάτη πίστα. #firstdance #γάμος #weddingdj #amazedjs #destinationweddinggreece",
+   "yt_tags": "Amaze DJs, wedding DJ, DJ γάμου, γάμος, πρώτος χορός, first dance, σπινθηροβόλα, cold sparks, τελετή στη θάλασσα, beach wedding, γάμος στην παραλία, live μουσική τελετής, σαξόφωνο, είσοδος ζευγαριού, wedding entrance, πολυέλαιος, πίστα, wedding party, Greek wedding, destination wedding Greece, wedding DJ Greece, wedding DJ Thessaloniki, γάμος Θεσσαλονίκη, wedding highlights",
+   "cover": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-29_reel_cover.jpg"
+  },
+  {
+   "id": "AMAZE-2027-01-29-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-29T18:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-29_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-29_story_01.mp4",
+   "music": "Beautiful Uplifting — Twisterium"
+  },
+  {
+   "id": "NDT-2027-01-29-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-29T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-29_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-29_story_01.mp4",
+   "music": "Jungle Waves — DIMMYSAD"
+  },
+  {
+   "id": "NDT-2027-01-30-post",
+   "account": "NDT",
+   "type": "IMAGE",
+   "publish_at": "2027-01-30T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-30_post_01.jpg"
+   ],
+   "caption": "«Η πιο αξιόπιστη εταιρεία για την πλήρη ηχητική κάλυψη του γάμου, αλλά και οποιουδήποτε event!»\n— Chris, Google review ⭐⭐⭐⭐⭐\n\nΕυχαριστούμε, Chris! Αξιοπιστία για εμάς σημαίνει να είμαστε εκεί πριν από όλους και να φεύγουμε τελευταίοι.\n\n#googlereview #αξιοπιστία #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-30-post",
+   "account": "AMAZE",
+   "type": "IMAGE",
+   "publish_at": "2027-01-30T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-30_post_01.jpg"
+   ],
+   "caption": "Ένα τραγούδι που δεν μπορεί να λείψει από τον γάμο σας. Ποιο είναι; 🎧💍\n\nΓράψτε το στα σχόλια. Θα φτιάξουμε μια λίστα με τις αγαπημένες σας επιλογές!\n\n—\n\nOne song that simply can’t be missing from your wedding. Which is it? 🎧💍\n\nWrite it in the comments. We’ll put together a list of your favourite picks!\n\n#weddingsongs #weddingplaylist #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-30-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-30T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-30_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-30_story_01.mp4",
+   "music": "Luxury Life — Kulakovka"
+  },
+  {
+   "id": "AMAZE-2027-01-30-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-30T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-30_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-30_story_01.mp4",
+   "music": "Copper Nights — Pink_Sound"
+  },
+  {
+   "id": "NDT-2027-01-31-post",
+   "account": "NDT",
+   "type": "CAROUSEL",
+   "publish_at": "2027-01-31T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-31_post_01.jpg",
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-31_post_02.jpg"
+   ],
+   "caption": "Το ίδιο σημείο, με λίγες ώρες διαφορά. ☀️➡️🌙\n\nΤο μεσημέρι: truss, ηχεία, LED panels και ένας DJ στον τελευταίο έλεγχο.\nΤο βράδυ: ο δρόμος γεμάτος και τα φώτα στο μέγιστο.\n\nΠοια εικόνα προτιμάς, την 1 ή τη 2; 👇\n\n#beforeandafter #nightlife #NDT #eventproduction #θεσσαλονίκη"
+  },
+  {
+   "id": "AMAZE-2027-01-31-post",
+   "account": "AMAZE",
+   "type": "IMAGE",
+   "publish_at": "2027-01-31T21:00:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-31_post_01.jpg"
+   ],
+   "caption": "Ένας χορός, χιλιάδες σπίθες και όλα τα φωτάκια του κόσμου από πάνω σας. ✨🤍\n\nΚαλή Κυριακή και καλό μήνα από αύριο!\n\n—\n\nOne dance, a thousand sparks and all the fairy lights in the world above you. ✨🤍\n\nHappy Sunday, and happy new month from tomorrow!\n\n#firstdance #weddingsparks #amazedjs #weddingdj #destinationweddinggreece"
+  },
+  {
+   "id": "NDT-2027-01-31-story",
+   "account": "NDT",
+   "type": "STORY",
+   "publish_at": "2027-01-31T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-31_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-31_story_01.mp4",
+   "music": "Luxury Life 2 — Kulakovka"
+  },
+  {
+   "id": "AMAZE-2027-01-31-story",
+   "account": "AMAZE",
+   "type": "STORY",
+   "publish_at": "2027-01-31T21:05:00+02:00",
+   "images": [
+    "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-31_story_01.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-31_story_01.mp4",
+   "music": "Upbeat Pop — ViacheslavStarostin"
   }
  ]
 }
