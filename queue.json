@@ -3198,7 +3198,51 @@
     "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-17_post_03.jpg",
     "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/AMAZE/2027-01-17_post_04.jpg"
    ],
-   "caption": "Γνωρίστε την ομάδα πίσω από την πίστα σας. 🤍🎧\n\nDJs, ήχος και φωτισμός: άνθρωποι που συντονίζονται πριν ανοίξει η πίστα και χαμογελούν ως το τελευταίο τραγούδι.\n\nΚαλή Κυριακή από όλους μας!\n\n—\n\nMeet the team behind your dance floor. 🤍🎧\n\nDJs, sound and lighting: people who get in sync before the party starts and keep smiling until the last song.\n\nHappy Sunday from all of us!\n\n#meettheteam #weddingdjs #amazedjs #weddingdj #destinationweddinggreece"
+   "caption": "Γνωρίστε την ομάδα πίσω από την πίστα σας. 🤍🎧\n\nDJs, ήχος και φωτισμός: άνθρωποι που συντονίζονται πριν ανοίξει η πίστα και χαμογελούν ως το τελευταίο τραγούδι.\n\nΚαλή Κυριακή από όλους μας!\n\n—\n\nMeet the team behind your dance floor. 🤍🎧\n\nDJs, sound and lighting: people who get in sync before the party starts and keep smiling until the last song.\n\nHappy Sunday from all of us!\n\n#meettheteam #weddingdjs #amazedjs #weddingdj #destinationweddinggreece",
+   "people": [
+    {
+     "name": "Βασίλης",
+     "slide": 0,
+     "x": 0.52,
+     "y": 0.4
+    },
+    {
+     "name": "Κώστας",
+     "slide": 0,
+     "x": 0.77,
+     "y": 0.43
+    },
+    {
+     "name": "Πέτρος",
+     "slide": 0,
+     "x": 0.95,
+     "y": 0.43
+    },
+    {
+     "name": "Κώστας",
+     "slide": 1,
+     "x": 0.25,
+     "y": 0.46
+    },
+    {
+     "name": "Βασίλης",
+     "slide": 1,
+     "x": 0.57,
+     "y": 0.33
+    },
+    {
+     "name": "Πέτρος",
+     "slide": 1,
+     "x": 0.87,
+     "y": 0.48
+    },
+    {
+     "name": "Πέτρος",
+     "slide": 2,
+     "x": 0.65,
+     "y": 0.36
+    }
+   ]
   },
   {
    "id": "NDT-2027-01-17-story",
@@ -3486,7 +3530,57 @@
     "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-23_post_02.jpg",
     "https://raw.githubusercontent.com/malamaspe/social-media-assets/main/media/2027-01/NDT/2027-01-23_post_03.jpg"
    ],
-   "caption": "Πριν το showtime υπάρχει το φορτηγό. Και μετά το showtime, πάλι το φορτηγό. 🚐😄\n\nΏρες στον δρόμο, στησίματα από το πρωί και επιστροφές αργά τη νύχτα. Αυτή είναι η ομάδα που φροντίζει να ακούγονται και να φαίνονται όλα σωστά.\n\nΚαλό Σαββατοκύριακο από όλο το crew της NDT!\n\n#crewlife #roadcrew #NDT #eventproduction #θεσσαλονίκη"
+   "caption": "Πριν το showtime υπάρχει το φορτηγό. Και μετά το showtime, πάλι το φορτηγό. 🚐😄\n\nΏρες στον δρόμο, στησίματα από το πρωί και επιστροφές αργά τη νύχτα. Αυτή είναι η ομάδα που φροντίζει να ακούγονται και να φαίνονται όλα σωστά.\n\nΚαλό Σαββατοκύριακο από όλο το crew της NDT!\n\n#crewlife #roadcrew #NDT #eventproduction #θεσσαλονίκη",
+   "people": [
+    {
+     "name": "Βαγγέλης",
+     "slide": 0,
+     "x": 0.1,
+     "y": 0.42
+    },
+    {
+     "name": "Ψωμάκης",
+     "slide": 0,
+     "x": 0.37,
+     "y": 0.4
+    },
+    {
+     "name": "Πέτρος",
+     "slide": 0,
+     "x": 0.57,
+     "y": 0.3
+    },
+    {
+     "name": "Πέτρος",
+     "slide": 1,
+     "x": 0.22,
+     "y": 0.5
+    },
+    {
+     "name": "Κώστας",
+     "slide": 1,
+     "x": 0.7,
+     "y": 0.62
+    },
+    {
+     "name": "Κώστας",
+     "slide": 2,
+     "x": 0.21,
+     "y": 0.45
+    },
+    {
+     "name": "Δάμος",
+     "slide": 2,
+     "x": 0.46,
+     "y": 0.38
+    },
+    {
+     "name": "Πέτρος",
+     "slide": 2,
+     "x": 0.66,
+     "y": 0.4
+    }
+   ]
   },
   {
    "id": "AMAZE-2027-01-23-post",
