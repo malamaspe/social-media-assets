@@ -36,6 +36,8 @@
  *                   LI_* (LI_AUTHOR, LI_NAME, LI_SINCE, LI_TOKEN_AT) τα γράφει μόνο του το script.
  *   LI_ENABLED      false για να σταματήσει μόνο το LinkedIn
  *   LI_VERSION      προαιρετικό, έκδοση LinkedIn API (YYYYMM, προεπιλογή στο CFG)
+ *   RUN_ERR_*       τα γράφει και τα σβήνει μόνο του (σφάλμα εκτέλεσης: email μόνο αν κρατήσει πάνω από 1 ώρα,
+ *                   και «✅ Δουλεύει ξανά» όταν περάσει)
  *                   Στο LinkedIn πάνε ΜΟΝΟ τα posts του linkedin.json (δικά τους κείμενα), ποτέ τα posts του queue.json.
  *
  * Συναρτήσεις που τρέχεις με το χέρι:
@@ -70,6 +72,7 @@ const CFG = {
   LI_VERSION: '202611',       // οι εκδόσεις του LinkedIn ισχύουν περίπου 1 χρόνο· αλλάζει με LI_VERSION
   LI_TOKEN_DAYS: 60,
   LI_MAX_CHARS: 3000,
+  RUN_ERR_MAIL_MIN: 60,       // σφάλμα εκτέλεσης (π.χ. «Μη διαθέσιμη διεύθυνση»): email μόνο αν κρατήσει τόσα λεπτά
 };
 
 // ------------------------------------------------------------------ helpers
@@ -623,7 +626,7 @@ function run() {
   if (!lock.tryLock(5000)) return;
   try {
     const q = fetchQueue_();
-    if (prop_('PAUSED', 'false') === 'true') { syncSheet_(q); return; }
+    if (prop_('PAUSED', 'false') === 'true') { syncSheet_(q); runOk_(); return; }
     const S = P_();
     const now = new Date();
     try { liTokenCheck_(S, now, false); } catch (e) { console.log('LinkedIn token: ' + e.message); }
@@ -660,12 +663,48 @@ function run() {
     try { manualReelsToStories_(q, S, now); } catch (e) { console.log('Reels εφαρμογής → story: ' + e.message); }
     syncSheet_(q);
     try { syncReelsToDrive_(q, 2); } catch (e) { console.log('Reels → Drive: ' + e.message); }
+    runOk_();
   } catch (e) {
-    notify_('Σφάλμα εκτέλεσης', e.message);
-    throw e;
+    runError_(e);
   } finally {
     lock.releaseLock();
   }
+}
+
+// ------------------------------------------------------------------ σφάλματα εκτέλεσης
+// Στιγμιαία σφάλματα της Google (π.χ. «Μη διαθέσιμη διεύθυνση» ή 503 στο queue.json) λύνονται συνήθως στην
+// επόμενη εκτέλεση (10′). Γι' αυτό: email ΜΟΝΟ αν το πρόβλημα κρατήσει πάνω από RUN_ERR_MAIL_MIN λεπτά, και
+// ένα email «✅ Δουλεύει ξανά» όταν περάσει. Μέχρι τότε γράφεται μόνο στο αρχείο καταγραφής (Εκτελέσεις).
+// Τα σφάλματα συγκεκριμένων δημοσιεύσεων (Απέτυχε / Παραλείφθηκε) έχουν δικά τους email, όπως πριν.
+// Ιδιότητες: RUN_ERR_SINCE, RUN_ERR_COUNT, RUN_ERR_LAST, RUN_ERR_MAILED (τις γράφει και τις σβήνει μόνο του).
+function runError_(e) {
+  const S = P_(), now = new Date();
+  const since = S.getProperty('RUN_ERR_SINCE') || now.toISOString();
+  const n = Number(S.getProperty('RUN_ERR_COUNT') || 0) + 1;
+  const msg = String((e && e.message) || e);
+  S.setProperties({ RUN_ERR_SINCE: since, RUN_ERR_COUNT: String(n), RUN_ERR_LAST: msg.slice(0, 500) });
+  const mins = Math.round((now - new Date(since)) / 60000);
+  console.error('Σφάλμα εκτέλεσης (' + n + 'η συνεχόμενη, ' + mins + '′): ' + msg);
+  if (mins >= CFG.RUN_ERR_MAIL_MIN && !S.getProperty('RUN_ERR_MAILED')) {
+    S.setProperty('RUN_ERR_MAILED', now.toISOString());
+    notify_('Σφάλμα εκτέλεσης εδώ και ' + mins + ' λεπτά',
+      'Το IG Publisher δεν τρέχει σωστά από ' + athens_(new Date(since), 'dd/MM HH:mm') + ' (' + n + ' συνεχόμενες αποτυχίες).\n' +
+      'Οι δημοσιεύσεις περιμένουν και βγαίνουν μόλις λυθεί· όσες περάσουν 3 ώρες από την ώρα τους παραλείπονται (με δικό τους email).\n\n' +
+      'Τελευταίο σφάλμα:\n' + msg + '\n\nΜόλις δουλέψει ξανά θα σου έρθει email «✅ Δουλεύει ξανά».');
+  }
+}
+
+function runOk_() {
+  const S = P_();
+  const since = S.getProperty('RUN_ERR_SINCE');
+  if (!since) return;
+  const mailed = S.getProperty('RUN_ERR_MAILED');
+  const n = S.getProperty('RUN_ERR_COUNT') || '?';
+  ['RUN_ERR_SINCE', 'RUN_ERR_COUNT', 'RUN_ERR_LAST', 'RUN_ERR_MAILED'].forEach(function (k) { S.deleteProperty(k); });
+  console.log('Δουλεύει ξανά (το πρόβλημα ξεκίνησε ' + since + ', ' + n + ' αποτυχίες)');
+  if (mailed) notify_('✅ Δουλεύει ξανά',
+    'Το IG Publisher τρέχει ξανά κανονικά (το πρόβλημα ξεκίνησε ' + athens_(new Date(since), 'dd/MM HH:mm') + ', ' + n + ' συνεχόμενες αποτυχίες).\n' +
+    'Οι δημοσιεύσεις που περίμεναν βγαίνουν κανονικά· για όσες πέρασαν πάνω από 3 ώρες έρχεται ξεχωριστό email «Παραλείφθηκε».');
 }
 
 // ------------------------------------------------------------------ reels από την εφαρμογή → story
