@@ -385,3 +385,7 @@ smm AMAZE-2027-01-15-post md5=f464fefb276338f4a11b4163079629d2
 2027-01 reelclip_IMG_2677.MOV md5=42edabdbf7051b9bb0422e25b46ffd3e
 2027-01 reelclip_IMG_2712.MOV md5=f967d1c9402c33077f6faf25156983d6
 2027-01 reelclip_VID_20261212_231612.mp4 md5=3a8dff141449e890b902ed97be55d3f4
+2027-01 ndt_hotel_hall.jpg phash=c353b3aa0ba3e07c
+2027-01 ndt_office_speakers.jpg phash=b0f79a22c4f16d91
+2027-01 ndt_restaurant_dj.jpg phash=ed84732e9ce32619
+2027-01 ndt_venue_view_band.jpg phash=9f66203bcda7330c
