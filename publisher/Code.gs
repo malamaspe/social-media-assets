@@ -377,19 +377,40 @@ function fbVideo_(pid, pt, edge, videoUrl, desc) {
   return { id: r.post_id || st.video_id, link: '' };
 }
 
+// Φωτογραφία στο Facebook. Το Facebook απορρίπτει μερικές φορές στην τύχη μια σωστή εικόνα («Missing or invalid
+// image file», code 324 / subcode 2069019· 27/12/2026). Τότε ξαναδοκιμάζεται ΜΟΝΟ αυτή η εικόνα, όχι όλο το post:
+// 2 φορές από το URL και 2 φορές στέλνοντας το ίδιο το αρχείο. Τα άλλα σφάλματα περνάνε κανονικά.
+function isFbImageGlitch_(msg) { return /\[code 324,|subcode 2069019\]/.test(String(msg)); }
+
+function fbPhoto_(pid, pt, url, extra) {
+  const waits = [4000, 8000, 15000];
+  for (let i = 0; ; i++) {
+    try {
+      const src = i < 2 ? { url: url } : { source: UrlFetchApp.fetch(url).getBlob() };
+      const r = api_('post', pid + '/photos', Object.assign(src, extra), pt);
+      if (i) console.log('Facebook: η εικόνα πέρασε στην ' + (i + 1) + 'η προσπάθεια: ' + url);
+      return r;
+    } catch (e) {
+      if (i >= waits.length || !isFbImageGlitch_(e.message)) throw e;
+      console.log('Facebook: η εικόνα απορρίφθηκε (' + (i + 1) + 'η προσπάθεια), ξαναδοκιμή: ' + url);
+      Utilities.sleep(waits[i]);
+    }
+  }
+}
+
 function publishFb_(item) {
   const pid = fbPageId_(item.account);
   const pt = pageToken_(pid, item.account);
   const cap = item.fb_caption || item.caption || '';
   switch (item.type) {
     case 'IMAGE': {
-      const r = api_('post', pid + '/photos', { url: item.images[0], message: cap, published: 'true' }, pt);
+      const r = fbPhoto_(pid, pt, item.images[0], { message: cap, published: 'true' });
       return { id: r.post_id || r.id, link: 'https://www.facebook.com/' + (r.post_id || r.id) };
     }
     case 'CAROUSEL': {
       const p = { message: cap };
       item.images.forEach(function (u, i) {
-        const ph = api_('post', pid + '/photos', { url: u, published: 'false' }, pt);
+        const ph = fbPhoto_(pid, pt, u, { published: 'false' });
         p['attached_media[' + i + ']'] = JSON.stringify({ media_fbid: ph.id });
       });
       const r = api_('post', pid + '/feed', p, pt);
@@ -397,7 +418,7 @@ function publishFb_(item) {
     }
     case 'STORY': {
       if (item.video) return fbVideo_(pid, pt, 'video_stories', item.video, '');
-      const ph = api_('post', pid + '/photos', { url: item.images[0], published: 'false' }, pt);
+      const ph = fbPhoto_(pid, pt, item.images[0], { published: 'false' });
       const r = api_('post', pid + '/photo_stories', { photo_id: ph.id }, pt);
       return { id: r.post_id || ph.id, link: '' };
     }
